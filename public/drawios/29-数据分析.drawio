@@ -1,0 +1,268 @@
+<mxfile host="65bd71144e">
+    <diagram name="数据分析" id="data-analysis">
+        <mxGraphModel dx="936" dy="647" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="供应链数据分析体系" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#1f4e79;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="20" width="400" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="collection-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f4fd;strokeColor=#1f497d;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="100" width="300" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="collection-title" value="数据采集" style="text;html=1;strokeColor=none;fillColor=#1f497d;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-data" value="内部数据&lt;br&gt;ERP、WMS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="160" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="external-data" value="外部数据&lt;br&gt;市场、供应商" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="160" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="realtime-data" value="实时数据&lt;br&gt;传感器、IoT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="160" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="structured-data" value="结构化数据&lt;br&gt;数据库" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="220" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="unstructured-data" value="非结构化数据&lt;br&gt;文档、邮件" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="220" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="historical-data" value="历史数据&lt;br&gt;趋势分析" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="220" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="processing-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="100" width="300" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="processing-title" value="数据处理" style="text;html=1;strokeColor=none;fillColor=#d6b656;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="410" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-cleaning" value="数据清洗&lt;br&gt;去重、纠错" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="160" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-integration" value="数据集成&lt;br&gt;多源整合" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="160" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-transformation" value="数据转换&lt;br&gt;格式统一" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="160" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-validation" value="数据验证&lt;br&gt;质量检查" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="220" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-enrichment" value="数据增强&lt;br&gt;补充完善" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="220" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-standardization" value="数据标准化&lt;br&gt;规范统一" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="220" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="methods-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="750" y="100" width="350" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="methods-title" value="分析方法" style="text;html=1;strokeColor=none;fillColor=#82b366;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="descriptive-analysis" value="描述性分析&lt;br&gt;现状描述" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="160" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="diagnostic-analysis" value="诊断性分析&lt;br&gt;原因分析" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="160" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="predictive-analysis" value="预测性分析&lt;br&gt;趋势预测" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="160" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="prescriptive-analysis" value="规范性分析&lt;br&gt;决策建议" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1030" y="160" width="60" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="statistical-analysis" value="统计分析&lt;br&gt;相关性" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="220" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine-learning" value="机器学习&lt;br&gt;模式识别" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="220" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-mining" value="数据挖掘&lt;br&gt;隐藏规律" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="220" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="optimization-analysis" value="优化分析&lt;br&gt;最优解" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="220" width="50" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="tools-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="350" width="300" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="tools-title" value="分析工具" style="text;html=1;strokeColor=none;fillColor=#b85450;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="360" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="excel-tool" value="Excel&lt;br&gt;基础分析" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="410" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="sql-tool" value="SQL&lt;br&gt;数据查询" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="410" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="python-tool" value="Python&lt;br&gt;高级分析" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="r-tool" value="R语言&lt;br&gt;统计分析" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="470" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="tableau-tool" value="Fine BI&lt;br&gt;可视化" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="470" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="powerbi-tool" value="AI&lt;br&gt;人工智能" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="visualization-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="350" width="300" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="visualization-title" value="可视化展示" style="text;html=1;strokeColor=none;fillColor=#9673a6;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="410" y="360" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="dashboard" value="仪表盘&lt;br&gt;实时监控" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="410" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="charts" value="图表&lt;br&gt;趋势展示" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="410" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="reports" value="报表&lt;br&gt;定期汇报" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="alerts" value="预警&lt;br&gt;异常提醒" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="470" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="kpi-scorecards" value="KPI记分卡&lt;br&gt;绩效展示" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="470" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="interactive-analysis" value="交互分析&lt;br&gt;深度挖掘" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="decision-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="750" y="350" width="350" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="decision-title" value="决策支持" style="text;html=1;strokeColor=none;fillColor=#ad1457;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="360" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="strategic-decision" value="战略决策&lt;br&gt;长期规划" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="tactical-decision" value="战术决策&lt;br&gt;中期调整" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="operational-decision" value="运营决策&lt;br&gt;日常管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="emergency-decision" value="应急决策&lt;br&gt;快速响应" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="410" width="50" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="risk-assessment" value="风险评估&lt;br&gt;风险识别" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="scenario-analysis" value="情景分析&lt;br&gt;多方案比较" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="sensitivity-analysis" value="敏感性分析&lt;br&gt;影响因子" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="optimization-recommendation" value="优化建议&lt;br&gt;改进方案" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="470" width="50" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow1" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#3498db;strokeColor=#2980b9;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="190" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow2" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#3498db;strokeColor=#2980b9;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="190" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow3" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#7d3c98;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="190" y="300" width="20" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow4" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#7d3c98;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="540" y="300" width="20" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow5" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#7d3c98;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="915" y="300" width="20" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow6" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#e74c3c;strokeColor=#c0392b;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="430" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow7" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#e74c3c;strokeColor=#c0392b;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="430" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-label1" value="处理" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#3498db;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="365" y="170" width="20" height="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-label2" value="分析" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#3498db;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="715" y="170" width="20" height="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-label3" value="可视化" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#e74c3c;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="410" width="30" height="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-label4" value="决策" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#e74c3c;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="715" y="410" width="20" height="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="analysis-process-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="580" width="1050" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="analysis-process-title" value="数据分析流程" style="text;html=1;strokeColor=none;fillColor=#4682b4;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="590" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="problem-definition" value="问题定义" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-collection" value="数据收集" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-preprocessing" value="数据预处理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="exploratory-analysis" value="探索性分析" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="440" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="model-building" value="模型构建" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="model-validation" value="模型验证" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="results-interpretation" value="结果解释" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="680" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="report-generation" value="报告生成" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="action-implementation" value="行动实施" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="840" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="monitoring-feedback" value="监控反馈" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#4682b4;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="920" y="620" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow1" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="260" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow2" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow3" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow4" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow5" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="580" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow6" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="660" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow7" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="740" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow8" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="process-arrow9" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#4682b4;strokeColor=#4682b4;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="900" y="630" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="feedback-arrow" value="" style="shape=curvedArrow;whiteSpace=wrap;html=1;rounded=1;fillColor=#4682b4;strokeColor=#4682b4;" parent="1" vertex="1">
+                    <mxGeometry x="980" y="600" width="40" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

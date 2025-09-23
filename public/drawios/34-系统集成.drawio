@@ -1,0 +1,181 @@
+<mxfile host="65bd71144e">
+    <diagram name="供应链系统集成架构" id="supply-chain-integration">
+        <mxGraphModel dx="936" dy="647" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="供应链系统集成架构" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#2E3440;" parent="1" vertex="1">
+                    <mxGeometry x="450" y="20" width="270" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="presentation-layer" value="表现层 (Presentation Layer)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5E81AC;strokeColor=#4C566A;fontColor=white;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="80" width="1000" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="web-portal" value="Web门户" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#88C0D0;strokeColor=#5E81AC;fontColor=#2E3440;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="120" y="150" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="mobile-app" value="移动应用" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#88C0D0;strokeColor=#5E81AC;fontColor=#2E3440;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="150" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="api-gateway" value="API网关" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#88C0D0;strokeColor=#5E81AC;fontColor=#2E3440;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="440" y="150" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="report-system" value="报表系统" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#88C0D0;strokeColor=#5E81AC;fontColor=#2E3440;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="150" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="monitor-dashboard" value="监控面板" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#88C0D0;strokeColor=#5E81AC;fontColor=#2E3440;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="150" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="business-layer" value="业务层 (Business Layer)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BF616A;strokeColor=#A3515A;fontColor=white;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="220" width="1000" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="erp-system" value="ERP系统&lt;br&gt;企业资源规划" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D08770;strokeColor=#BF616A;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="120" y="290" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="scm-system" value="SCM系统&lt;br&gt;供应链管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D08770;strokeColor=#BF616A;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="290" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="wms-system" value="WMS系统&lt;br&gt;仓储管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D08770;strokeColor=#BF616A;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="440" y="290" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="tms-system" value="TMS系统&lt;br&gt;运输管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D08770;strokeColor=#BF616A;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="290" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="crm-system" value="CRM系统&lt;br&gt;客户关系管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D08770;strokeColor=#BF616A;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="290" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="srm-system" value="SRM系统&lt;br&gt;供应商关系管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D08770;strokeColor=#BF616A;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="920" y="290" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="service-layer" value="服务层 (Service Layer)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A3BE8C;strokeColor=#8FAE7A;fontColor=white;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="380" width="1000" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="esb" value="ESB&lt;br&gt;企业服务总线" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B5C99A;strokeColor=#A3BE8C;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="120" y="450" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="message-queue" value="消息队列&lt;br&gt;MQ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B5C99A;strokeColor=#A3BE8C;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="450" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="microservice-gateway" value="微服务网关" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B5C99A;strokeColor=#A3BE8C;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="440" y="450" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="workflow-engine" value="工作流引擎" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B5C99A;strokeColor=#A3BE8C;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="450" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="rule-engine" value="规则引擎" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B5C99A;strokeColor=#A3BE8C;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="450" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-layer" value="数据层 (Data Layer)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBCB8B;strokeColor=#D4B86A;fontColor=#2E3440;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="540" width="1000" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="main-database" value="主数据库&lt;br&gt;MySQL/Oracle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0E68C;strokeColor=#EBCB8B;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="120" y="610" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-warehouse" value="数据仓库&lt;br&gt;Data Warehouse" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0E68C;strokeColor=#EBCB8B;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="610" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="cache-system" value="缓存系统&lt;br&gt;Redis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0E68C;strokeColor=#EBCB8B;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="440" y="610" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="document-store" value="文档存储&lt;br&gt;MongoDB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0E68C;strokeColor=#EBCB8B;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="610" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="big-data-platform" value="大数据平台&lt;br&gt;Hadoop/Spark" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0E68C;strokeColor=#EBCB8B;fontColor=#2E3440;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="610" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="integration-patterns" value="集成模式" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#2E3440;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="700" width="100" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="sync-integration" value="同步集成" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#81A1C1;strokeColor=#5E81AC;fontColor=white;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="700" width="80" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="async-integration" value="异步集成" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#81A1C1;strokeColor=#5E81AC;fontColor=white;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="300" y="700" width="80" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="batch-integration" value="批量集成" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#81A1C1;strokeColor=#5E81AC;fontColor=white;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="700" width="80" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="realtime-integration" value="实时集成" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#81A1C1;strokeColor=#5E81AC;fontColor=white;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="700" width="80" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="tech-standards" value="技术标准" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#2E3440;" parent="1" vertex="1">
+                    <mxGeometry x="650" y="700" width="100" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="rest-api" value="REST API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B48EAD;strokeColor=#A3515A;fontColor=white;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="700" width="70" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="soap" value="SOAP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B48EAD;strokeColor=#A3515A;fontColor=white;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="700" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="graphql" value="GraphQL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B48EAD;strokeColor=#A3515A;fontColor=white;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="940" y="700" width="70" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow1" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#4C566A;strokeWidth=2;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="180" y="190" as="sourcePoint"/>
+                        <mxPoint x="180" y="290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow2" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#4C566A;strokeWidth=2;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="340" y="190" as="sourcePoint"/>
+                        <mxPoint x="340" y="290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow3" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#4C566A;strokeWidth=2;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="500" y="190" as="sourcePoint"/>
+                        <mxPoint x="500" y="290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow4" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#4C566A;strokeWidth=2;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="180" y="350" as="sourcePoint"/>
+                        <mxPoint x="180" y="450" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow5" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#4C566A;strokeWidth=2;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="340" y="350" as="sourcePoint"/>
+                        <mxPoint x="340" y="450" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow6" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#4C566A;strokeWidth=2;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="180" y="510" as="sourcePoint"/>
+                        <mxPoint x="180" y="610" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow7" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#4C566A;strokeWidth=2;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="340" y="510" as="sourcePoint"/>
+                        <mxPoint x="340" y="610" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="horizontal-flow1" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#BF616A;strokeWidth=1;dashed=1;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="240" y="320" as="sourcePoint"/>
+                        <mxPoint x="280" y="320" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="horizontal-flow2" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#BF616A;strokeWidth=1;dashed=1;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="400" y="320" as="sourcePoint"/>
+                        <mxPoint x="440" y="320" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="horizontal-flow3" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#BF616A;strokeWidth=1;dashed=1;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="560" y="320" as="sourcePoint"/>
+                        <mxPoint x="600" y="320" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="horizontal-flow4" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#BF616A;strokeWidth=1;dashed=1;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="720" y="320" as="sourcePoint"/>
+                        <mxPoint x="760" y="320" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

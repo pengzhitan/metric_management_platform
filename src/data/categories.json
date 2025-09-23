@@ -1,0 +1,98 @@
+[
+  {
+    "id": "strategy",
+    "name": "战略管理",
+    "description": "供应链战略规划、目标设定、发展方向等战略管理知识",
+    "icon": "Target",
+    "color": "from-indigo-500 to-purple-600",
+    "moduleIds": ["strategy-planning", "goal-setting", "development-direction"]
+  },
+  {
+    "id": "planning",
+    "name": "计划管理",
+    "description": "主计划、生产计划、需求预测等计划管理知识",
+    "icon": "Calendar",
+    "color": "from-blue-500 to-indigo-500",
+    "moduleIds": ["master-planning", "production-planning", "demand-forecasting"]
+  },
+  {
+    "id": "procurement",
+    "name": "采购管理",
+    "description": "采购策略、降本措施、采购流程等采购管理知识",
+    "icon": "ShoppingCart",
+    "color": "from-cyan-500 to-blue-500",
+    "moduleIds": ["procurement-strategy", "cost-reduction", "procurement-process"]
+  },
+  {
+    "id": "supplier",
+    "name": "供应商管理",
+    "description": "供应商分类、评估、合作伙伴关系等供应商管理知识",
+    "icon": "Users",
+    "color": "from-teal-500 to-cyan-500",
+    "moduleIds": ["supplier-classification", "supplier-evaluation", "partnership-management"]
+  },
+  {
+    "id": "production",
+    "name": "生产管理",
+    "description": "制造流程、工艺管控、产能规划等生产管理知识",
+    "icon": "Settings",
+    "color": "from-green-500 to-teal-500",
+    "moduleIds": ["manufacturing-process", "process-control", "capacity-planning"]
+  },
+  {
+    "id": "inventory",
+    "name": "库存管理",
+    "description": "库存控制、物料管理、周转优化等库存管理知识",
+    "icon": "Package",
+    "color": "from-emerald-500 to-green-500",
+    "moduleIds": ["inventory-control", "material-management", "turnover-optimization"]
+  },
+  {
+    "id": "quality",
+    "name": "质量管理",
+    "description": "质量标准、测试流程、品质控制等质量管理知识",
+    "icon": "CheckCircle",
+    "color": "from-lime-500 to-emerald-500",
+    "moduleIds": ["quality-standards", "testing-process", "quality-control"]
+  },
+  {
+    "id": "logistics",
+    "name": "物流配送",
+    "description": "物流网络、配送管理、运输优化等物流配送知识",
+    "icon": "Truck",
+    "color": "from-yellow-500 to-lime-500",
+    "moduleIds": ["logistics-network", "distribution-management", "transportation-optimization"]
+  },
+  {
+    "id": "risk",
+    "name": "风险管理",
+    "description": "风险识别、应对策略、预防措施等风险管理知识",
+    "icon": "Shield",
+    "color": "from-orange-500 to-yellow-500",
+    "moduleIds": ["risk-identification", "response-strategy", "prevention-measures"]
+  },
+  {
+    "id": "performance",
+    "name": "绩效指标体系",
+    "description": "KPI指标、考核标准、数据分析等绩效管理知识",
+    "icon": "BarChart3",
+    "color": "from-red-500 to-orange-500",
+    "moduleIds": ["kpi-indicators", "assessment-standards", "data-analysis"]
+  },
+  {
+    "id": "organization",
+    "name": "组织架构与流程",
+    "description": "部门职责、业务流程、协作机制等组织管理知识",
+    "icon": "Network",
+    "color": "from-pink-500 to-red-500",
+    "moduleIds": ["department-responsibilities", "business-process", "collaboration-mechanism"]
+  },
+  {
+    "id": "digital",
+    "name": "数字化平台",
+    "description": "系统建设、技术应用、平台管理等数字化知识",
+    "icon": "Monitor",
+    "color": "from-violet-500 to-pink-500",
+    "moduleIds": ["system-construction", "technology-application", "platform-management"]
+  }
+]

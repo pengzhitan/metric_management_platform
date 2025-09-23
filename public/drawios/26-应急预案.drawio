@@ -1,0 +1,218 @@
+<mxfile host="65bd71144e">
+    <diagram name="应急预案" id="emergency-plan">
+        <mxGraphModel dx="936" dy="647" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="供应链应急预案管理体系" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#1f4e79;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="20" width="400" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="classification-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f4fd;strokeColor=#1f497d;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="100" width="300" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="classification-title" value="预案分类" style="text;html=1;strokeColor=none;fillColor=#1f497d;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="supply-emergency" value="供应中断&lt;br&gt;应急预案" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="160" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="quality-emergency" value="质量事故&lt;br&gt;应急预案" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="160" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="logistics-emergency" value="物流中断&lt;br&gt;应急预案" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="160" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="production-emergency" value="生产事故&lt;br&gt;应急预案" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="220" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="it-emergency" value="IT系统&lt;br&gt;应急预案" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="220" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="natural-emergency" value="自然灾害&lt;br&gt;应急预案" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="220" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="elements-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="100" width="300" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="elements-title" value="预案要素" style="text;html=1;strokeColor=none;fillColor=#d6b656;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="410" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="trigger-conditions" value="触发条件&lt;br&gt;启动标准" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="160" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="response-team" value="应急团队&lt;br&gt;组织架构" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="160" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="action-steps" value="行动步骤&lt;br&gt;操作流程" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="160" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="resources" value="资源配置&lt;br&gt;物资准备" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="220" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="communication" value="沟通机制&lt;br&gt;信息传递" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="220" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="recovery-plan" value="恢复计划&lt;br&gt;业务重启" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="220" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="response-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="750" y="100" width="350" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="response-title" value="响应流程" style="text;html=1;strokeColor=none;fillColor=#82b366;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="detection" value="事件检测&lt;br&gt;风险识别" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="160" width="70" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="assessment" value="影响评估&lt;br&gt;等级判定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="160" width="70" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="activation" value="预案启动&lt;br&gt;团队集结" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="160" width="70" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="implementation" value="措施实施&lt;br&gt;行动执行" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="160" width="50" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="monitoring" value="过程监控&lt;br&gt;效果跟踪" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="210" width="70" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="adjustment" value="动态调整&lt;br&gt;策略优化" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="210" width="70" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="recovery" value="业务恢复&lt;br&gt;正常运营" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="210" width="70" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="evaluation" value="事后评估&lt;br&gt;经验总结" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="210" width="50" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="organization-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="350" width="300" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="organization-title" value="组织架构" style="text;html=1;strokeColor=none;fillColor=#b85450;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="360" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="command-center" value="应急指挥中心&lt;br&gt;统一指挥" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="410" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="response-teams" value="专业响应小组&lt;br&gt;分工协作" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="410" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="support-teams" value="后勤保障组&lt;br&gt;资源支持" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="external-support" value="外部支援&lt;br&gt;合作伙伴" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="470" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="communication-center" value="信息沟通中心&lt;br&gt;协调联络" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="470" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="decision-support" value="决策支持组&lt;br&gt;专家咨询" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="resources-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="350" width="300" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="resources-title" value="资源保障" style="text;html=1;strokeColor=none;fillColor=#9673a6;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="410" y="360" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="emergency-inventory" value="应急库存&lt;br&gt;物资储备" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="410" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="backup-suppliers" value="备用供应商&lt;br&gt;替代方案" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="410" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="financial-reserves" value="应急资金&lt;br&gt;财务支持" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="equipment" value="应急设备&lt;br&gt;工具准备" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="470" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="transportation" value="运输保障&lt;br&gt;物流支持" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="470" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="information-systems" value="信息系统&lt;br&gt;技术支撑" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="training-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="750" y="350" width="350" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="training-title" value="培训演练" style="text;html=1;strokeColor=none;fillColor=#ad1457;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="360" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="plan-training" value="预案培训&lt;br&gt;知识普及" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="skill-training" value="技能培训&lt;br&gt;能力提升" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="tabletop-exercise" value="桌面演练&lt;br&gt;方案推演" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="410" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="full-exercise" value="实战演练&lt;br&gt;全面测试" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="410" width="50" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="assessment-improvement" value="评估改进&lt;br&gt;持续优化" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="regular-update" value="定期更新&lt;br&gt;版本管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="certification" value="认证考核&lt;br&gt;资质管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="470" width="70" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="knowledge-base" value="知识库&lt;br&gt;经验积累" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="470" width="50" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow1" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#3498db;strokeColor=#2980b9;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="190" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow2" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#3498db;strokeColor=#2980b9;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="190" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow3" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#7d3c98;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="190" y="300" width="20" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow4" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#7d3c98;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="540" y="300" width="20" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow5" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#7d3c98;arrowWidth=0.4;arrowSize=0.4;" parent="1" vertex="1">
+                    <mxGeometry x="915" y="300" width="20" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-arrow1" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#229954;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="840" y="170" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-arrow2" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#229954;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="930" y="170" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-arrow3" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#229954;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="1020" y="170" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-arrow4" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#229954;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="840" y="220" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-arrow5" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#229954;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="930" y="220" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-arrow6" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#229954;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="1020" y="220" width="20" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-label1" value="要素" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#3498db;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="365" y="170" width="20" height="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-label2" value="流程" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#3498db;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="715" y="170" width="20" height="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="emergency-cycle" value="持续改进" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1f497d;strokeColor=#1f497d;fontSize=14;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="1150" y="250" width="100" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="940" y="350" as="sourcePoint"/>
+                        <mxPoint x="1020" y="350" as="targetPoint"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

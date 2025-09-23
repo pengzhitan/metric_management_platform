@@ -1,0 +1,256 @@
+[
+  {
+    "id": "rel-1",
+    "sourceId": "strategy-planning",
+    "targetId": "goal-setting",
+    "type": "dependency",
+    "strength": 0.9,
+    "description": "战略规划为目标设定提供方向指导"
+  },
+  {
+    "id": "rel-2",
+    "sourceId": "strategy-planning",
+    "targetId": "development-direction",
+    "type": "influence",
+    "strength": 0.8,
+    "description": "战略规划影响发展方向的制定"
+  },
+  {
+    "id": "rel-3",
+    "sourceId": "master-planning",
+    "targetId": "production-planning",
+    "type": "dependency",
+    "strength": 0.9,
+    "description": "主计划为生产计划提供基础数据"
+  },
+  {
+    "id": "rel-4",
+    "sourceId": "master-planning",
+    "targetId": "demand-forecasting",
+    "type": "influence",
+    "strength": 0.8,
+    "description": "主计划影响需求预测决策"
+  },
+  {
+    "id": "rel-5",
+    "sourceId": "procurement-strategy",
+    "targetId": "supplier-selection",
+    "type": "guidance",
+    "strength": 0.9,
+    "description": "采购策略指导供应商选择"
+  },
+  {
+    "id": "rel-6",
+    "sourceId": "procurement-strategy",
+    "targetId": "contract-management",
+    "type": "framework",
+    "strength": 0.8,
+    "description": "采购策略为合同管理提供框架"
+  },
+  {
+    "sourceId": "procurement-strategy",
+    "targetId": "cost-reduction",
+    "type": "guides",
+    "strength": 0.8,
+    "description": "采购策略指导降本措施的制定和实施"
+  },
+  {
+    "sourceId": "procurement-strategy",
+    "targetId": "procurement-process",
+    "type": "guides",
+    "strength": 0.9,
+    "description": "采购策略指导采购流程的设计和优化"
+  },
+  {
+    "id": "rel-7",
+    "sourceId": "supplier-classification",
+    "targetId": "supplier-evaluation",
+    "type": "foundation",
+    "strength": 0.8,
+    "description": "供应商分类为评估提供基础"
+  },
+  {
+    "id": "rel-8",
+    "sourceId": "supplier-classification",
+    "targetId": "partnership-management",
+    "type": "guidance",
+    "strength": 0.7,
+    "description": "供应商分类指导合作伙伴关系管理"
+  },
+  {
+    "id": "rel-9",
+    "sourceId": "manufacturing-process",
+    "targetId": "process-control",
+    "type": "implementation",
+    "strength": 0.9,
+    "description": "制造流程通过工艺管控来实施"
+  },
+  {
+    "id": "rel-10",
+    "sourceId": "manufacturing-process",
+    "targetId": "capacity-planning",
+    "type": "constraint",
+    "strength": 0.8,
+    "description": "制造流程约束产能规划"
+  },
+  {
+    "id": "rel-11",
+    "sourceId": "inventory-control",
+    "targetId": "material-management",
+    "type": "coordination",
+    "strength": 0.9,
+    "description": "库存控制与物料管理协调配合"
+  },
+  {
+    "id": "rel-12",
+    "sourceId": "inventory-control",
+    "targetId": "turnover-optimization",
+    "type": "objective",
+    "strength": 0.8,
+    "description": "库存控制以周转优化为目标"
+  },
+  {
+    "id": "rel-13",
+    "sourceId": "quality-standards",
+    "targetId": "testing-process",
+    "type": "guidance",
+    "strength": 0.9,
+    "description": "质量标准指导测试流程"
+  },
+  {
+    "id": "rel-14",
+    "sourceId": "quality-standards",
+    "targetId": "quality-control",
+    "type": "foundation",
+    "strength": 0.8,
+    "description": "质量标准为品质控制提供基础"
+  },
+  {
+    "id": "rel-15",
+    "sourceId": "logistics-network",
+    "targetId": "distribution-management",
+    "type": "framework",
+    "strength": 0.9,
+    "description": "物流网络为配送管理提供框架"
+  },
+  {
+    "id": "rel-16",
+    "sourceId": "logistics-network",
+    "targetId": "transportation-optimization",
+    "type": "constraint",
+    "strength": 0.8,
+    "description": "物流网络约束运输优化"
+  },
+  {
+    "id": "rel-17",
+    "sourceId": "risk-identification",
+    "targetId": "response-strategy",
+    "type": "foundation",
+    "strength": 0.9,
+    "description": "风险识别为应对策略提供基础"
+  },
+  {
+    "id": "rel-18",
+    "sourceId": "risk-identification",
+    "targetId": "prevention-measures",
+    "type": "guidance",
+    "strength": 0.8,
+    "description": "风险识别指导预防措施制定"
+  },
+  {
+    "id": "rel-19",
+    "sourceId": "kpi-indicators",
+    "targetId": "assessment-standards",
+    "type": "foundation",
+    "strength": 0.9,
+    "description": "KPI指标为考核标准提供基础"
+  },
+  {
+    "id": "rel-20",
+    "sourceId": "kpi-indicators",
+    "targetId": "data-analysis",
+    "type": "input",
+    "strength": 0.8,
+    "description": "KPI指标为数据分析提供输入"
+  },
+  {
+    "id": "rel-21",
+    "sourceId": "department-responsibilities",
+    "targetId": "business-process",
+    "type": "foundation",
+    "strength": 0.9,
+    "description": "部门职责为业务流程提供基础"
+  },
+  {
+    "id": "rel-22",
+    "sourceId": "department-responsibilities",
+    "targetId": "collaboration-mechanism",
+    "type": "guidance",
+    "strength": 0.8,
+    "description": "部门职责指导协作机制建立"
+  },
+  {
+    "id": "rel-23",
+    "sourceId": "system-construction",
+    "targetId": "technology-application",
+    "type": "framework",
+    "strength": 0.9,
+    "description": "系统建设为技术应用提供框架"
+  },
+  {
+    "id": "rel-24",
+    "sourceId": "system-construction",
+    "targetId": "platform-management",
+    "type": "foundation",
+    "strength": 0.8,
+    "description": "系统建设为平台管理提供基础"
+  },
+  {
+    "id": "rel-25",
+    "sourceId": "production-planning",
+    "targetId": "demand-forecasting",
+    "type": "coordination",
+    "strength": 0.8,
+    "description": "生产计划与需求预测协调配合"
+  },
+  {
+    "id": "rel-26",
+    "sourceId": "demand-forecasting",
+    "targetId": "production-planning",
+    "type": "input",
+    "strength": 0.9,
+    "description": "需求预测为生产计划提供输入数据"
+  },
+  {
+    "id": "rel-27",
+    "sourceId": "process-control",
+    "targetId": "manufacturing-process",
+    "type": "implementation",
+    "strength": 0.9,
+    "description": "工艺管控实施制造流程"
+  },
+  {
+    "id": "rel-28",
+    "sourceId": "process-control",
+    "targetId": "capacity-planning",
+    "type": "coordination",
+    "strength": 0.8,
+    "description": "工艺管控与产能规划协调配合"
+  },
+  {
+    "id": "rel-29",
+    "sourceId": "capacity-planning",
+    "targetId": "manufacturing-process",
+    "type": "constraint",
+    "strength": 0.8,
+    "description": "产能规划约束制造流程"
+  },
+  {
+    "id": "rel-30",
+    "sourceId": "capacity-planning",
+    "targetId": "process-control",
+    "type": "coordination",
+    "strength": 0.8,
+    "description": "产能规划与工艺管控协调配合"
+  }
+]

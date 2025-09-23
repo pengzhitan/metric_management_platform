@@ -1,0 +1,180 @@
+import { motion } from 'framer-motion';
+import { Button } from 'antd';
+import { User, Menu, X } from 'lucide-react';
+import { useState } from 'react';
+import { useLocation } from 'react-router-dom';
+import { useAppStore } from '@/store/useAppStore';
+
+const Navbar = () => {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { user, setUser } = useAppStore();
+  const location = useLocation();
+
+  const menuItems = [
+    { label: '首页', href: '/' },
+    { label: '产品介绍', href: '/product' },
+    { label: '学习中心', href: '/learning' },
+    { label: '知识库', href: '/knowledge' },
+    { label: '关于我们', href: '/about' },
+  ];
+
+  const isActive = (href: string) => {
+    return location.pathname === href;
+  };
+
+  const handleLogin = () => {
+    // 模拟登录
+    setUser({ name: '用户', email: 'user@example.com' });
+  };
+
+  const handleLogout = () => {
+    setUser(null);
+  };
+
+  return (
+    <motion.nav
+      className="fixed top-0 left-0 right-0 z-50 bg-white/10 backdrop-blur-md border-b border-white/20"
+      initial={{ y: -100, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.6 }}
+    >
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16">
+          {/* Logo */}
+          <motion.div
+            className="flex items-center space-x-2 cursor-pointer"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            onClick={() => window.location.href = '/'}
+          >
+            <img 
+              src="/cvte-logo.svg" 
+              alt="CVTE Logo" 
+              className="h-8 sm:h-10 w-auto transition-all duration-300 hover:scale-110 hover:drop-shadow-lg"
+            />
+            <span className="text-white font-bold text-xl hidden sm:block">知识学习平台</span>
+          </motion.div>
+
+          {/* Desktop Menu */}
+          <div className="hidden md:flex items-center space-x-8">
+            {menuItems.map((item, index) => {
+              const active = isActive(item.href);
+              return (
+                <motion.a
+                  key={item.label}
+                  href={item.href}
+                  className={`text-white/90 hover:text-white transition-colors duration-200 relative ${
+                    active ? 'text-white' : ''
+                  }`}
+                  whileHover={{ y: -2 }}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: index * 0.1 }}
+                >
+                  {item.label}
+                  {active && (
+                    <motion.div
+                      className="absolute -bottom-1 left-0 right-0 h-0.5 bg-primary-400"
+                      layoutId="activeTab"
+                    />
+                  )}
+                </motion.a>
+              );
+            })}
+          </div>
+
+          {/* User Actions */}
+          <div className="flex items-center space-x-4">
+            {user ? (
+              <div className="flex items-center space-x-3">
+                <div className="hidden sm:flex items-center space-x-2 text-white/90">
+                  <User className="w-4 h-4" />
+                  <span className="text-sm">{user.name}</span>
+                </div>
+                <Button
+                  type="text"
+                  className="text-white/90 hover:text-white border-white/30 hover:border-white/50"
+                  onClick={handleLogout}
+                >
+                  退出
+                </Button>
+              </div>
+            ) : (
+              <motion.div
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 0.3 }}
+              >
+                <Button
+                  type="primary"
+                  className="bg-primary-500 hover:bg-primary-600 border-none shadow-tech"
+                  onClick={handleLogin}
+                >
+                  登录
+                </Button>
+              </motion.div>
+            )}
+
+            {/* Mobile Menu Button */}
+            <button
+              className="md:hidden text-white/90 hover:text-white transition-colors"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            >
+              {isMobileMenuOpen ? (
+                <X className="w-6 h-6" />
+              ) : (
+                <Menu className="w-6 h-6" />
+              )}
+            </button>
+          </div>
+        </div>
+
+        {/* Mobile Menu */}
+        <motion.div
+          className="md:hidden overflow-hidden"
+          initial={false}
+          animate={{
+            height: isMobileMenuOpen ? 'auto' : 0,
+            opacity: isMobileMenuOpen ? 1 : 0,
+          }}
+          transition={{ duration: 0.3 }}
+        >
+          <div className="py-4 space-y-3 border-t border-white/20">
+            {menuItems.map((item, index) => {
+              const active = isActive(item.href);
+              return (
+                <motion.a
+                  key={item.label}
+                  href={item.href}
+                  className={`block text-white/90 hover:text-white transition-colors duration-200 py-2 ${
+                    active ? 'text-white font-medium' : ''
+                  }`}
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{
+                    opacity: isMobileMenuOpen ? 1 : 0,
+                    x: isMobileMenuOpen ? 0 : -20,
+                  }}
+                  transition={{ delay: index * 0.1 }}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  {item.label}
+                </motion.a>
+              );
+            })}
+            
+            {user && (
+              <div className="pt-3 border-t border-white/20">
+                <div className="flex items-center space-x-2 text-white/90 py-2">
+                  <User className="w-4 h-4" />
+                  <span className="text-sm">{user.name}</span>
+                </div>
+              </div>
+            )}
+          </div>
+        </motion.div>
+      </div>
+    </motion.nav>
+  );
+};
+
+export default Navbar;

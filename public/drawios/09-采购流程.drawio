@@ -1,0 +1,115 @@
+<mxfile host="65bd71144e">
+    <diagram name="采购流程" id="procurement-process">
+        <mxGraphModel dx="936" dy="647" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="采购流程管理体系" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#1f4e79;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="20" width="400" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="requirement-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f4fd;strokeColor=#1f497d;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="100" width="280" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="requirement-title" value="需求确认" style="text;html=1;strokeColor=none;fillColor=#1f497d;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="demand-analysis" value="需求分析" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="spec-define" value="规格定义" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="180" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="budget-approval" value="预算审批" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="purchase-request" value="采购申请" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="180" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="supplier-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="100" width="280" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="supplier-title" value="供应商选择" style="text;html=1;strokeColor=none;fillColor=#d6b656;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="supplier-search" value="供应商寻源" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="supplier-eval" value="供应商评估" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="rfq-process" value="询价比价" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="supplier-select" value="供应商选定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="contract-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="690" y="100" width="280" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="contract-title" value="合同签订" style="text;html=1;strokeColor=none;fillColor=#82b366;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="contract-negotiate" value="合同谈判" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="710" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="terms-confirm" value="条款确认" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="legal-review" value="法务审核" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="710" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="contract-sign" value="合同签署" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="order-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="1010" y="100" width="280" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="order-title" value="订单执行" style="text;html=1;strokeColor=none;fillColor=#b85450;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="1020" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="po-issue" value="订单下达" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1030" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="delivery-track" value="交期跟踪" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="quality-inspect" value="质量检验" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1030" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="goods-receive" value="货物接收" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="payment-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="1320" y="100" width="280" height="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="payment-title" value="付款结算" style="text;html=1;strokeColor=none;fillColor=#9673a6;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=white;" parent="1" vertex="1">
+                    <mxGeometry x="1330" y="110" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="invoice-verify" value="发票核对" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1340" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="payment-approve" value="付款审批" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1450" y="160" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="payment-execute" value="付款执行" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1340" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="record-archive" value="记录归档" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1450" y="210" width="90" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow1" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#3498db;strokeColor=#2980b9;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="330" y="180" width="40" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow2" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#229954;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="650" y="180" width="40" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow3" value="" style="shape=singleArrow;direction=east;whiteSpace=wrap;html=1;fillColor=#f39c12;strokeColor=#e67e22;arrowWidth=0.3;arrowSize=0.3;" parent="1" vertex="1">
+                    <mxGeometry x="970" y="180" width="40" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="arrow5" value="" style="shape=singleArrow;direction=west;whiteSpace=wrap;html=1;fillColor=#9b59b6;strokeColor=#8e44ad;arrowWidth=0.3;arrowSize=0.3;rotation=-180;" parent="1" vertex="1">
+                    <mxGeometry x="1290" y="180" width="30" height="20" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -1,0 +1,169 @@
+<mxfile host="65bd71144e">
+    <diagram name="LTC2.0供应链应用架构" id="supply-chain-architecture">
+        <mxGraphModel dx="815" dy="647" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="1">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="LTC 供应链应用架构" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#1f4e79;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="20" width="400" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="portal-layer" value="门户层" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="90" width="1500" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="unified-portal" value="统一门户" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="160" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="identity-auth" value="身份认证" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="160" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="sso" value="单点登录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+                    <mxGeometry x="460" y="160" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="permission-mgmt" value="权限管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="160" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="business-layer" value="业务应用层" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="230" width="1500" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="srm-system" value="SRM (供应商关系管理)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="300" width="280" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="supplier-mgmt" value="供应商管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="supplier-eval" value="供应商评估" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="supplier-collab" value="供应商协同" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="contract-mgmt" value="合同管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="aps-system" value="APS (高级计划排程)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="300" width="280" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="demand-plan" value="需求计划" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="supply-plan" value="供应计划" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="production-plan" value="生产计划" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="mrp" value="物料需求计划" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="wms-system" value="WMS (仓储管理系统)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="670" y="300" width="280" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="inbound-mgmt" value="入库管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="680" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="outbound-mgmt" value="出库管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="800" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="inventory-mgmt" value="库存管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="680" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="location-mgmt" value="货位管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="800" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="nyy-system" value="NYY (采购执行系统)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="970" y="300" width="280" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="purchase-req" value="采购申请" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="980" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="purchase-order" value="采购订单" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="1100" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="purchase-exec" value="采购执行" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="980" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="purchase-analysis" value="采购分析" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="1100" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="cmp-system" value="CMP (合规管理平台)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1270" y="300" width="280" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="compliance-check" value="合规检查" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="1280" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="risk-control" value="风险管控" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="1400" y="360" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="audit-mgmt" value="审计管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="1280" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="policy-mgmt" value="政策管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="1400" y="410" width="100" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="platform-layer" value="平台服务层" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="480" width="1500" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="workflow-engine" value="工作流引擎" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="550" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rule-engine" value="规则引擎" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="220" y="550" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="message-middleware" value="消息中间件" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="550" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="data-service" value="数据服务" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="550" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="integration-service" value="集成服务" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="550" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="api-gateway" value="API网关" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="780" y="550" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="monitor-service" value="监控服务" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="920" y="550" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="config-mgmt" value="配置管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="550" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="infrastructure-layer" value="基础设施层" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="630" width="1500" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="database-cluster" value="数据库集群" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="700" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="cache-cluster" value="缓存集群" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+                    <mxGeometry x="300" y="700" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="file-storage" value="文件存储" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="700" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="search-engine" value="搜索引擎" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="700" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="log-service" value="日志服务" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+                    <mxGeometry x="900" y="700" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="external-layer" value="外部系统" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="790" width="1500" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="erp-system" value="ERP系统" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="860" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="mes-system" value="MES系统" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="860" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="crm-system" value="CRM系统" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+                    <mxGeometry x="460" y="860" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="financial-system" value="财务系统" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="860" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="third-party" value="第三方服务" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="860" width="120" height="50" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
