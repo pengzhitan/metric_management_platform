@@ -215,7 +215,7 @@ const DocumentViewer: React.FC = () => {
   // 滚动事件监听器
   useEffect(() => {
     const handleScroll = () => {
-      const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      const scrollTop = window.pageYOffset || window.document.documentElement.scrollTop;
       setShowScrollToTop(scrollTop > 300);
     };
 

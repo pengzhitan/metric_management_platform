@@ -67,6 +67,8 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
 
   useEffect(() => {
     const loadMarkdownFile = async () => {
+      let actualFileName: string | undefined;
+      let fileUrl: string | undefined;
       try {
         setLoading(true);
         setError(null);
@@ -108,8 +110,8 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
           return fileName;
         };
         
-        const actualFileName = getActualFileName(filePath);
-        const fileUrl = `/documents/${actualFileName}`;
+        actualFileName = getActualFileName(filePath);
+        fileUrl = `/documents/${actualFileName}`;
         
         console.log('映射后的文件名:', actualFileName);
         console.log('请求URL:', fileUrl);
@@ -126,7 +128,7 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
       } catch (err) {
         console.error('加载Markdown文件失败:', err);
         console.error('原始文件路径:', filePath);
-        console.error('尝试的URL:', fileUrl);
+        console.error('尝试的URL:', fileUrl ?? '未定义');
         
         const errorMessage = err instanceof Error ? err.message : '加载文档时发生未知错误';
         setError(errorMessage);
@@ -139,9 +141,9 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
 
 **提取的文件名:** ${fileName}
 
-**映射后的文件名:** ${actualFileName}
+**映射后的文件名:** ${actualFileName ?? '未定义'}
 
-**请求URL:** ${fileUrl}
+**请求URL:** ${fileUrl ?? '未定义'}
 
 **错误信息:** ${errorMessage}
 
@@ -299,7 +301,7 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
                   {children}
                 </td>
               ),
-              code: ({ inline, children }) => {
+              code: ({ node, inline, className, children, ...props }: any) => {
                 if (inline) {
                   return (
                     <code className="bg-gray-100 text-blue-600 px-1 py-0.5 rounded text-sm font-mono">
