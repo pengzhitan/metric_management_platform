@@ -1,10 +1,11 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import rehypeHighlight from 'rehype-highlight';
 import { motion } from 'framer-motion';
 import { FileText, AlertCircle, Loader2, List } from 'lucide-react';
 import 'highlight.js/styles/atom-one-dark.css';
+import mermaid from 'mermaid';
 
 interface MarkdownViewerProps {
   filePath: string;
@@ -40,6 +41,38 @@ const extractHeadings = (content: string): TocItem[] => {
   }
 
   return headings;
+};
+
+// 渲染 mermaid 流程图的组件
+const MermaidChart: React.FC<{ code: string }> = ({ code }) => {
+  const [svg, setSvg] = useState<string>('');
+  const idRef = useRef(`mermaid-${Math.random().toString(36).slice(2)}`);
+
+  useEffect(() => {
+    let canceled = false;
+    try {
+      mermaid.initialize({ startOnLoad: false, securityLevel: 'loose', theme: 'neutral' });
+      (async () => {
+        try {
+          const { svg } = await mermaid.render(idRef.current, code);
+          if (!canceled) setSvg(svg);
+        } catch (err: any) {
+          if (!canceled) {
+            setSvg(`<pre class="bg-red-50 text-red-700 p-3 rounded">Mermaid 渲染失败: ${err?.message || String(err)}</pre>`);
+          }
+        }
+      })();
+    } catch (err: any) {
+      if (!canceled) {
+        setSvg(`<pre class="bg-red-50 text-red-700 p-3 rounded">Mermaid 初始化失败: ${err?.message || String(err)}</pre>`);
+      }
+    }
+    return () => { canceled = true; };
+  }, [code]);
+
+  return (
+    <div className="my-4 overflow-x-auto" dangerouslySetInnerHTML={{ __html: svg || '<div class="text-gray-500">正在渲染流程图...</div>' }} />
+  );
 };
 
 const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
@@ -302,6 +335,11 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
                 </td>
               ),
               code: ({ node, inline, className, children, ...props }: any) => {
+                const txt = String(children).replace(/\n$/, '');
+                // 识别 mermaid 代码块并渲染为流程图
+                if (!inline && /language-mermaid/.test(className || '')) {
+                  return <MermaidChart code={txt} />;
+                }
                 if (inline) {
                   return (
                     <code className="bg-gray-100 text-blue-600 px-1 py-0.5 rounded text-sm font-mono">
