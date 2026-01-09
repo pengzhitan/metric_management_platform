@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Button, message } from 'antd';
-import { User, Menu, X, Home, Package, GraduationCap, BookOpen, Database, Info } from 'lucide-react';
+import { User, Menu, X, Home, Package, GraduationCap, Database, Info } from 'lucide-react';
 import { useState } from 'react';
 import { useLocation, Link, useNavigate } from 'react-router-dom';
 import { useAppStore } from '@/store/useAppStore';

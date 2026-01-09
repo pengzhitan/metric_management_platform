@@ -8,22 +8,18 @@ import {
   Map, 
   Workflow, 
   Zap, 
-  Rocket, 
   Users,
   CheckCircle,
   ArrowRight,
   Star,
   Award,
-  TrendingUp,
   MessageCircle,
-  Bot,
   Search,
   FileText,
   PenTool,
   Code,
   BookOpen,
-  BarChart3,
-  Info
+  BarChart3
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -111,33 +107,6 @@ const ProductIntroduction = () => {
       description: "产品开发智能化工具",
       icon: <Code className="w-6 h-6" />,
       color: "from-tech-400 to-tech-600"
-    }
-  ];
-
-  const roadmapItems = [
-    {
-      phase: "第一阶段",
-      title: "基础平台建设",
-      description: "完善知识库和基础功能",
-      timeline: "2025 Q1",
-      color: "from-primary-400 to-primary-600",
-      icon: <Layers className="w-6 h-6" />
-    },
-    {
-      phase: "第二阶段",
-      title: "AI助手集成",
-      description: "个性化推荐",
-      timeline: "2025 Q3",
-      color: "from-secondary-400 to-secondary-600",
-      icon: <Bot className="w-6 h-6" />
-    },
-    {
-      phase: "第三阶段",
-      title: "生态系统扩展",
-      description: "构建完整的学习生态",
-      timeline: "2026 Q1",
-      color: "from-tech-400 to-tech-600",
-      icon: <TrendingUp className="w-6 h-6" />
     }
   ];
 

@@ -3,35 +3,10 @@ import { useAppStore } from '@/store/useAppStore';
 import { useNavigate } from 'react-router-dom';
 import { message } from 'antd';
 import DomainCard from './DomainCard';
-import {
-  Code,
-  Factory,
-  Truck,
-  TrendingUp,
-  DollarSign,
-} from 'lucide-react';
 
 const DomainsSection = () => {
   const { domains } = useAppStore();
   const navigate = useNavigate();
-
-  // 图标映射
-  const iconMap = {
-    'rd': Code,
-    'manufacturing': Factory,
-    'supply-chain': Truck,
-    'marketing': TrendingUp,
-    'finance': DollarSign,
-  };
-
-  // 颜色映射
-  const colorMap = {
-    'rd': 'bg-gradient-to-br from-blue-500 to-blue-600',
-    'manufacturing': 'bg-gradient-to-br from-green-500 to-green-600',
-    'supply-chain': 'bg-gradient-to-br from-purple-500 to-purple-600',
-    'marketing': 'bg-gradient-to-br from-orange-500 to-orange-600',
-    'finance': 'bg-gradient-to-br from-red-500 to-red-600',
-  };
 
   // 背景渐变映射
   const gradientMap = {
@@ -107,8 +82,6 @@ const DomainsSection = () => {
         {/* Domains Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 lg:gap-8">
           {domains.map((domain, index) => {
-            const IconComponent = iconMap[domain.id as keyof typeof iconMap];
-            const color = colorMap[domain.id as keyof typeof colorMap];
             const gradient = gradientMap[domain.id as keyof typeof gradientMap];
 
             return (
@@ -117,8 +90,6 @@ const DomainsSection = () => {
                 id={domain.id}
                 title={domain.title}
                 description={domain.description}
-                icon={IconComponent}
-                color={color}
                 gradient={gradient}
                 index={index}
                 onClick={() => handleCardClick(domain.id)}

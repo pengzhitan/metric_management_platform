@@ -23,7 +23,7 @@ const documents: Document[] = [
     icon: <Database className="w-6 h-6" />,
     path: 'huawei-digital-transformation',
     tags: ['数字化转型', '企业架构', '变革管理', '华为实践'],
-    svgPath: '/svgs/华为数字化转型之道-思维导图.svg'
+    svgPath: `${import.meta.env.BASE_URL}svgs/华为数字化转型之道-思维导图.svg`
   },
   {
     id: '7',

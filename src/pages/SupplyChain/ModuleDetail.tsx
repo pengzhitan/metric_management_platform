@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link, useParams, useNavigate } from 'react-router-dom';
-import { ArrowLeft, BookOpen, Clock, Users, Star, ChevronRight, Target, Lightbulb, TrendingUp, Network, DollarSign, Workflow, GitBranch, BarChart3, Settings, CheckCircle, Activity, Zap, RefreshCw, Award, TrendingDown, Cpu } from 'lucide-react';
+import { ArrowLeft, BookOpen, Clock, Users, Star, ChevronRight, Target, Workflow, TrendingUp } from 'lucide-react';
 import { useSupplyChainStore } from '@/store/supplyChainStore';
 
 
@@ -10,8 +10,8 @@ const ModuleDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
   const basename = import.meta.env.BASE_URL;
-  const { modules, getModuleById, getRelatedModules, setSelectedModule } = useSupplyChainStore();
-  const [isFullscreen, setIsFullscreen] = useState(false);
+  const { getModuleById, getRelatedModules, setSelectedModule } = useSupplyChainStore();
+  const [isFullscreen] = useState(false);
 
   const module = id ? getModuleById(id) : null;
   const relatedModules = id ? getRelatedModules(id) : [];

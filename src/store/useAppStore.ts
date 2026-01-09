@@ -8,6 +8,11 @@ interface Domain {
   color: string;
 }
 
+interface User {
+  name: string;
+  email: string;
+}
+
 interface AppState {
   // 领域数据
   domains: Domain[];
@@ -17,13 +22,13 @@ interface AppState {
   isLoading: boolean;
   
   // 用户状态
-  user: any | null;
+  user: User | null;
   
   // Actions
   setDomains: (domains: Domain[]) => void;
   setSelectedDomain: (domainId: string | null) => void;
   setLoading: (loading: boolean) => void;
-  setUser: (user: any | null) => void;
+  setUser: (user: User | null) => void;
 }
 
 export const useAppStore = create<AppState>((set) => ({

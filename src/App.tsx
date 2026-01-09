@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import Home from "@/pages/Home";
 import ProductIntroduction from "@/pages/ProductIntroduction";
 import SupplyChainHome from "@/pages/SupplyChain/SupplyChainHome";
@@ -10,11 +10,8 @@ import DocumentViewer from "@/pages/DocumentViewer";
 
 
 export default function App() {
-  // Get the base URL from Vite environment variables
-  const basename = import.meta.env.BASE_URL;
-
   return (
-    <Router basename={basename}>
+    <Router>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/product" element={<ProductIntroduction />} />

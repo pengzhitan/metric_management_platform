@@ -27,6 +27,8 @@ interface Link {
   strength: number;
 }
 
+type TextAnchor = 'start' | 'middle' | 'end';
+
 const KnowledgeMap: React.FC = () => {
   const { modules, relationships, categories } = useSupplyChainStore();
   const svgRef = useRef<SVGSVGElement>(null);
@@ -69,14 +71,6 @@ const KnowledgeMap: React.FC = () => {
   };
 
   // 关系类型颜色映射
-  const relationshipColors = {
-    dependency: '#8B5CF6',    // 紫色
-    influence: '#06B6D4',     // 青色
-    collaboration: '#84CC16', // 绿色
-    sequence: '#F97316',      // 橙色
-    'cross-category': '#EC4899' // 粉色
-  };
-
   // 检测文字标签碰撞的函数
   const detectLabelCollision = (nodes: Node[], currentNode: Node, labelY: number) => {
     const labelHeight = 20; // 文字标签高度
@@ -133,7 +127,7 @@ const KnowledgeMap: React.FC = () => {
       risk: { centerX: 650, centerY: 480 }
     };
 
-    modules.forEach((module, index) => {
+    modules.forEach((module) => {
       const categoryPos = categoryPositions[module.categoryId as keyof typeof categoryPositions] || { centerX: 400, centerY: 300 };
       const categoryModules = modules.filter(m => m.categoryId === module.categoryId);
       const moduleIndex = categoryModules.indexOf(module);
@@ -453,7 +447,7 @@ const KnowledgeMap: React.FC = () => {
             </defs>
             
             {/* 连接线 */}
-            {filteredLinks.map((link, index) => {
+            {filteredLinks.map((link) => {
               const sourceNode = filteredNodes.find(n => n.id === link.source);
               const targetNode = filteredNodes.find(n => n.id === link.target);
               
@@ -509,7 +503,7 @@ const KnowledgeMap: React.FC = () => {
               
               return (
                 <path
-                  key={index}
+                  key={`${link.source}-${link.target}-${link.type}`}
                   d={pathData}
                   stroke={strokeColor}
                   strokeWidth={strokeWidth}
@@ -527,7 +521,6 @@ const KnowledgeMap: React.FC = () => {
             {/* 节点 */}
             {filteredNodes.map((node) => {
               const isSelected = selectedNode === node.id;
-              const category = categories.find(c => c.id === node.category);
               const nodeColor = categoryColors[node.category as keyof typeof categoryColors] || '#6B7280';
               const IconComponent = iconMap[node.category as keyof typeof iconMap];
               const isRelated = selectedNode ? relatedNodeIds.has(node.id) : true;
@@ -621,7 +614,7 @@ const KnowledgeMap: React.FC = () => {
                   <text
                     x={labelPos.x}
                     y={labelPos.y - 2}
-                    textAnchor={labelPos.anchor as any}
+                    textAnchor={labelPos.anchor as TextAnchor}
                     className={`fill-white text-xs font-medium pointer-events-none transition-all duration-300 ${
                       isSelected ? 'font-bold' : isHighlighted ? 'font-semibold' : ''
                     }`}

@@ -79,7 +79,7 @@ export const useSupplyChainStore = create<SupplyChainStore>()(devtools(
     
     // Actions
     initializeData: () => {
-      set((state) => ({
+      set(() => ({
         categories: categoriesData as Category[],
         modules: modulesData as Module[],
         relationships: relationshipsData as Relationship[]
@@ -215,7 +215,7 @@ export const useSupplyChainStore = create<SupplyChainStore>()(devtools(
     
     // Search actions
     searchModules: (query, filters) => {
-      const { modules, categories } = get();
+      const { modules } = get();
       const searchFilters = filters || get().uiState.searchFilters;
       const results: SearchResult[] = [];
       
@@ -282,7 +282,7 @@ export const useSupplyChainStore = create<SupplyChainStore>()(devtools(
     
     // Knowledge map actions
     generateKnowledgeMap: () => {
-      const { modules, relationships, categories } = get();
+      const { modules, relationships } = get();
       
       // Generate nodes with positions
       const nodes: KnowledgeMapNode[] = [];
@@ -293,7 +293,7 @@ export const useSupplyChainStore = create<SupplyChainStore>()(devtools(
         'risk': { centerX: 600, centerY: 400 }
       };
       
-      modules.forEach((module, index) => {
+      modules.forEach((module) => {
         const categoryPos = categoryPositions[module.categoryId as keyof typeof categoryPositions] || { centerX: 400, centerY: 300 };
         const moduleIndex = modules.filter(m => m.categoryId === module.categoryId).indexOf(module);
         const angle = (moduleIndex * 2 * Math.PI) / Math.max(3, modules.filter(m => m.categoryId === module.categoryId).length);

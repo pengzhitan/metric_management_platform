@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Button } from 'antd';
-import { ArrowRight, LucideIcon } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { useState } from 'react';
 import DomainVisual from './DomainVisual';
 
@@ -8,8 +8,6 @@ interface DomainCardProps {
   id: string;
   title: string;
   description: string;
-  icon: LucideIcon;
-  color: string;
   gradient: string;
   index: number;
   onClick?: () => void;
@@ -19,8 +17,6 @@ const DomainCard: React.FC<DomainCardProps> = ({
   id,
   title,
   description,
-  icon: Icon,
-  color,
   gradient,
   index,
   onClick,

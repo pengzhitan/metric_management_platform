@@ -1,7 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArrowLeft, Search, Map, BookOpen, Users, TrendingUp, ShoppingCart, Truck, Package, Shield, Target, Calendar, Settings, CheckCircle, BarChart3, Network, Monitor, Maximize2, X } from 'lucide-react';
+import { ArrowLeft, Search, Map, BookOpen, Users, ShoppingCart, Truck, Package, Shield, Target, Calendar, Settings, CheckCircle, BarChart3, Network, Monitor, Maximize2, X } from 'lucide-react';
 import { useSupplyChainStore } from '@/store/supplyChainStore';
 
 const iconMap = {
@@ -20,33 +20,24 @@ const iconMap = {
 };
 
 const SupplyChainHome: React.FC = () => {
-  const { categories, modules, searchModules, setActiveCategory, getModulesByCategory, setSelectedCategory } = useSupplyChainStore();
+  const { categories, searchModules, getModulesByCategory, setSelectedCategory } = useSupplyChainStore();
   const [searchTerm, setSearchTerm] = useState('');
-  const [isSearching, setIsSearching] = useState(false);
   const [activeTab, setActiveTab] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const navigate = useNavigate();
+  const basename = import.meta.env.BASE_URL;
 
   // 处理搜索
   const handleSearch = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!searchTerm.trim()) return;
-    
-    setIsSearching(true);
+
     try {
       await searchModules(searchTerm);
       navigate(`/supply-chain/search?q=${encodeURIComponent(searchTerm)}`);
     } catch (error) {
       console.error('搜索失败:', error);
-    } finally {
-      setIsSearching(false);
     }
-  };
-
-  // 处理分类点击
-  const handleCategoryClick = (categoryId: string) => {
-    setActiveCategory(categoryId);
-    navigate(`/supply-chain/category/${categoryId}`);
   };
 
   // 处理页面跳转并滚动到顶部
@@ -170,9 +161,9 @@ const SupplyChainHome: React.FC = () => {
               {/* 页签导航 */}
               <div className="flex flex-wrap border-b border-gray-200 mb-6">
                 {[
-                  { name: '系统集成图', image: '/svgs/00-供应链系统集成图.svg' },
-                  { name: '应用架构图', image: '/svgs/00-供应链应用架构图.svg' },
-                  { name: '执行流程图', image: '/svgs/00-供应链执行流程图.svg' }
+                  { name: '系统集成图', image: `${basename}svgs/00-供应链系统集成图.svg` },
+                  { name: '应用架构图', image: `${basename}svgs/00-供应链应用架构图.svg` },
+                  { name: '执行流程图', image: `${basename}svgs/00-供应链执行流程图.svg` }
                 ].map((tab, index) => (
                   <button
                     key={index}
@@ -192,9 +183,9 @@ const SupplyChainHome: React.FC = () => {
               <div className="flex items-center justify-center relative">
                 <img
                   src={[
-                    '/svgs/00-供应链系统集成图.svg',
-                    '/svgs/00-供应链应用架构.svg',
-                    '/svgs/00-供应链执行流程图.svg'
+                    `${basename}svgs/00-供应链系统集成图.svg`,
+                    `${basename}svgs/00-供应链应用架构图.svg`,
+                    `${basename}svgs/00-供应链执行流程图.svg`
                   ][activeTab]}
                   alt={[
                     '供应链系统集成图',
@@ -227,9 +218,9 @@ const SupplyChainHome: React.FC = () => {
                 </button>
                 <img
                   src={[
-                    '/svgs/00-供应链系统集成图.svg',
-                    '/svgs/00-供应链应用架构.svg',
-                    '/svgs/00-供应链执行流程图.svg'
+                    `${basename}svgs/00-供应链系统集成图.svg`,
+                    `${basename}svgs/00-供应链应用架构图.svg`,
+                    `${basename}svgs/00-供应链执行流程图.svg`
                   ][activeTab]}
                   alt={[
                     '供应链系统集成图',
@@ -269,7 +260,7 @@ const SupplyChainHome: React.FC = () => {
                         
                         <div className="space-y-2 sm:space-y-3 mb-4 sm:mb-6">
                           <h4 className="text-base sm:text-lg font-semibold text-white mb-2 sm:mb-3">包含模块：</h4>
-                          {categoryModules.map((module, moduleIndex) => (
+                          {categoryModules.map((module) => (
                             <Link
                               key={module.id}
                               to={`/supply-chain/module/${module.id}`}

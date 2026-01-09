@@ -46,7 +46,6 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
   const [content, setContent] = useState<string>('');
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
-  const [showToc, setShowToc] = useState<boolean>(true);
 
   // 提取目录
   const tocItems = useMemo(() => {
@@ -111,7 +110,7 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
         };
         
         actualFileName = getActualFileName(filePath);
-        fileUrl = `/documents/${actualFileName}`;
+        fileUrl = `${import.meta.env.BASE_URL}documents/${encodeURIComponent(actualFileName)}`;
         
         console.log('映射后的文件名:', actualFileName);
         console.log('请求URL:', fileUrl);
@@ -178,6 +177,25 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
     );
   }
 
+  if (error) {
+    return (
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.3 }}
+        className="bg-gray-800/50 backdrop-blur-md rounded-xl shadow-md border border-gray-700/50 overflow-hidden"
+      >
+        <div className="p-8 bg-white">
+          <div className="flex items-center space-x-3 text-red-600 mb-4">
+            <AlertCircle className="w-6 h-6" />
+            <h2 className="text-xl font-semibold">文档加载失败</h2>
+          </div>
+          <p className="text-gray-700 whitespace-pre-wrap">{error}</p>
+        </div>
+      </motion.div>
+    );
+  }
+
 
 
   return (
@@ -190,6 +208,11 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
         className="bg-gray-800/50 backdrop-blur-md rounded-xl shadow-md border border-gray-700/50 overflow-hidden"
       >
         <div className="p-8 bg-white">
+          <div className="flex items-center space-x-3 mb-6">
+            <FileText className="w-6 h-6 text-blue-600" />
+            <h1 className="text-2xl font-bold text-gray-900">{title}</h1>
+          </div>
+
           {/* 目录 */}
           {tocItems.length > 0 && (
             <div className="mb-8 p-6 bg-gray-50 rounded-lg border border-gray-200">
@@ -301,16 +324,23 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
                   {children}
                 </td>
               ),
-              code: ({ node, inline, className, children, ...props }: any) => {
+              code: (codeProps) => {
+                const { className, children } = codeProps;
+                const inline = (codeProps as { inline?: boolean }).inline;
+
                 if (inline) {
                   return (
-                    <code className="bg-gray-100 text-blue-600 px-1 py-0.5 rounded text-sm font-mono">
+                    <code
+                      className="bg-gray-100 text-blue-600 px-1 py-0.5 rounded text-sm font-mono"
+                    >
                       {children}
                     </code>
                   );
                 }
                 return (
-                  <code className="block bg-gray-100 text-gray-900 p-4 rounded-lg overflow-x-auto">
+                  <code
+                    className={`block bg-gray-100 text-gray-900 p-4 rounded-lg overflow-x-auto ${className ?? ''}`}
+                  >
                     {children}
                   </code>
                 );

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowLeft, Search, Filter, SortAsc, SortDesc, Clock, Target, Lightbulb, ChevronRight } from 'lucide-react';
-import { Link, useSearchParams, useNavigate } from 'react-router-dom';
+import { ArrowLeft, Search, Filter, SortAsc, SortDesc, Clock, Target, ChevronRight } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useSupplyChainStore } from '@/store/supplyChainStore';
 import { Module } from '@/types/supplyChain';
 
@@ -16,7 +16,6 @@ type SortOption = 'relevance' | 'name' | 'difficulty' | 'time';
 type SortOrder = 'asc' | 'desc';
 
 const SearchResults: React.FC = () => {
-  const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const { modules, categories } = useSupplyChainStore();
   
@@ -108,16 +107,18 @@ const SearchResults: React.FC = () => {
         case 'name':
           comparison = a.module.name.localeCompare(b.module.name);
           break;
-        case 'difficulty':
+        case 'difficulty': {
           const difficultyOrder = { '初级': 1, '中级': 2, '高级': 3 };
-          comparison = (difficultyOrder[a.module.difficulty as keyof typeof difficultyOrder] || 0) - 
+          comparison = (difficultyOrder[a.module.difficulty as keyof typeof difficultyOrder] || 0) -
                       (difficultyOrder[b.module.difficulty as keyof typeof difficultyOrder] || 0);
           break;
-        case 'time':
+        }
+        case 'time': {
           const timeA = parseInt(a.module.estimatedTime.replace(/\D/g, '')) || 0;
           const timeB = parseInt(b.module.estimatedTime.replace(/\D/g, '')) || 0;
           comparison = timeA - timeB;
           break;
+        }
       }
       
       return sortOrder === 'asc' ? comparison : -comparison;

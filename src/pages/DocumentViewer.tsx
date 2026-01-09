@@ -18,7 +18,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'procurement-supply-chain-management-3rd',
     title: '采购与供应链管理：一个实践者的角度（第3版）',
     description: '刘宝红供应链管理经典著作，从实践者角度深入解析采购与供应链管理的核心理念和方法论。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\MD\\采购与供应链管理：一个实践者的角度（第3版）.md',
+    filePath: 'documents/采购与供应链管理：一个实践者的角度（第3版）.md',
     category: '核心理论',
     tags: ['采购管理', '供应链理论', '实践指南']
   },
@@ -26,7 +26,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'three-lines-of-defense',
     title: '供应链的三道防线：需求预测、库存计划、供应链执行',
     description: '系统阐述供应链管理的三道防线理论，提供需求预测、库存计划和执行管理的完整解决方案。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\MD\\供应链的三道防线：需求预测、库存计划、供应链执行.md',
+    filePath: 'documents/供应链的三道防线：需求预测、库存计划、供应链执行.md',
     category: '核心理论',
     tags: ['需求预测', '库存计划', '执行管理']
   },
@@ -34,7 +34,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'high-cost-inventory-solutions',
     title: '供应链管理：高成本、高库存、重资产的解决方案',
     description: '针对企业面临的高成本、高库存、重资产问题，提供系统性的供应链优化解决方案。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\MD\\供应链管理：高成本、高库存、重资产的解决方案.md',
+    filePath: 'documents/供应链管理：高成本、高库存、重资产的解决方案.md',
     category: '解决方案',
     tags: ['成本控制', '库存优化', '资产管理']
   },
@@ -42,7 +42,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'practitioner-expert-path',
     title: '供应链管理：实践者的专家之路',
     description: '供应链管理职业发展指南，从初学者到专家的成长路径和能力建设体系。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\MD\\供应链管理：实践者的专家之路 (刘宝红).md',
+    filePath: 'documents/供应链管理：实践者的专家之路 (刘宝红).md',
     category: '职业发展',
     tags: ['职业发展', '能力建设', '专家成长']
   },
@@ -50,7 +50,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'heavy-to-light-assets',
     title: '供应链管理：重资产到轻资产的解决方案',
     description: '探讨企业从重资产向轻资产转型的策略和方法，提升投资回报率和运营效率。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\MD\\供应链管理：重资产到轻资产的解决方案 (刘宝红).md',
+    filePath: 'documents/供应链管理：重资产到轻资产的解决方案 (刘宝红).md',
     category: '解决方案',
     tags: ['资产转型', '轻资产', '运营优化']
   },
@@ -58,7 +58,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'demand-forecasting-inventory-planning',
     title: '需求预测和库存计划：一个实践者的角度',
     description: '深入解析需求预测和库存计划的技术方法和管理实践，提供可操作的实施指南。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\MD\\需求预测和库存计划：一个实践者的角度.md',
+    filePath: 'documents/需求预测和库存计划：一个实践者的角度.md',
     category: '技术方法',
     tags: ['需求预测', '库存计划', '技术方法']
   },
@@ -66,7 +66,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'supply-chain-knowledge-base',
     title: '行业供应链领域知识库',
     description: '供应链管理领域的综合知识库，涵盖理论基础、实践方法和行业应用。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\行业供应链领域知识库.md',
+    filePath: 'documents/行业供应链领域知识库.md',
     category: '知识库',
     tags: ['知识库', '理论基础', '行业应用']
   },
@@ -74,7 +74,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'cvte-supply-chain-knowledge',
     title: 'CVTE供应链管理知识库',
     description: 'CVTE企业供应链管理实践知识库，结合显示设备制造业特色的管理体系和方法。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\CVTE供应链管理知识库.md',
+    filePath: 'documents/CVTE供应链管理知识库.md',
     category: 'CVTE实践',
     tags: ['CVTE', '企业实践', '制造业']
   },
@@ -82,7 +82,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'supply-chain-terminology',
     title: '供应链域术语',
     description: '供应链管理领域的标准术语和概念定义，为专业交流和学习提供统一的语言基础。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\供应链域术语.md',
+    filePath: 'documents/供应链域术语.md',
     category: '术语标准',
     tags: ['术语', '标准', '概念定义']
   },
@@ -90,7 +90,7 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'huawei-digital-transformation',
     title: '华为数字化转型之道',
     description: '华为公司数字化转型的方法论和实践经验，涵盖转型框架、实施路径和关键成功要素。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\public\\documents\\华为数字化转型之道.md',
+    filePath: 'documents/华为数字化转型之道.md',
     category: '数字化转型',
     tags: ['华为', '数字化转型', '方法论', '实践']
   },
@@ -98,107 +98,14 @@ const documentMap: Record<string, DocumentInfo> = {
     id: 'huawei-digital-transformation-summary',
     title: '华为数字化转型之道（总结版）',
     description: '总结版文档，整合各章节核心要点，新增概述与使用指南以便快速阅览与检索。',
-    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\public\\documents\\华为数字化转型之道-总结版.md',
+    filePath: 'documents/华为数字化转型之道-总结版.md',
     category: '数字化转型（摘要）',
     tags: ['华为', '数字化转型', '摘要', '实践要点']
   }
 };
 
-// 动态文档发现函数
 const findDocumentByPath = async (pathId: string): Promise<DocumentInfo | null> => {
-  // 首先检查静态映射
-  if (documentMap[pathId]) {
-    return documentMap[pathId];
-  }
-
-  // 动态查找逻辑
-  const basePath = 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识';
-  
-  // 根据路径ID生成可能的文档标题
-  const titleMappings: Record<string, { title: string; description: string; category: string; tags: string[] }> = {
-    'procurement-supply-chain-management-3rd': {
-      title: '采购与供应链管理：一个实践者的角度（第3版）',
-      description: '刘宝红供应链管理经典著作，从实践者角度深入解析采购与供应链管理的核心理念和方法论。',
-      category: '核心理论',
-      tags: ['采购管理', '供应链理论', '实践指南']
-    },
-    'high-cost-inventory-solutions': {
-      title: '供应链管理：高成本、高库存、重资产的解决方案',
-      description: '针对企业面临的高成本、高库存、重资产问题，提供系统性的供应链优化解决方案。',
-      category: '解决方案',
-      tags: ['成本控制', '库存优化', '资产管理']
-    },
-    'three-lines-of-defense': {
-      title: '供应链的三道防线：需求预测、库存计划、供应链执行',
-      description: '系统阐述供应链管理的三道防线理论，提供需求预测、库存计划和执行管理的完整解决方案。',
-      category: '核心理论',
-      tags: ['需求预测', '库存计划', '执行管理']
-    },
-    'practitioner-expert-path': {
-      title: '供应链管理：实践者的专家之路',
-      description: '供应链管理职业发展指南，从初学者到专家的成长路径和能力建设体系。',
-      category: '职业发展',
-      tags: ['职业发展', '能力建设', '专家成长']
-    },
-    'heavy-to-light-assets': {
-      title: '供应链管理：重资产到轻资产的解决方案',
-      description: '探讨企业从重资产向轻资产转型的策略和方法，提升投资回报率和运营效率。',
-      category: '解决方案',
-      tags: ['资产转型', '轻资产', '运营优化']
-    },
-    'demand-forecasting-inventory-planning': {
-      title: '需求预测和库存计划：一个实践者的角度',
-      description: '深入解析需求预测和库存计划的技术方法和管理实践，提供可操作的实施指南。',
-      category: '技术方法',
-      tags: ['需求预测', '库存计划', '技术方法']
-    }
-  };
-
-  const mapping = titleMappings[pathId];
-  if (mapping) {
-    // 尝试查找对应的MD文件
-    const possiblePaths = [
-      `${basePath}\\MD\\${mapping.title.split('：')[0]}*.md`,
-      `${basePath}\\${mapping.title}.md`,
-      `${basePath}\\行业供应链领域知识库.md`,
-      `${basePath}\\CVTE供应链管理知识库.md`
-    ];
-
-    // 根据标题匹配文件
-    let filePath = '';
-    if (pathId === 'procurement-supply-chain-management-3rd') {
-      filePath = `${basePath}\\MD\\采购与供应链管理：一个实践者的角度（第3版）.md`;
-    } else if (pathId === 'high-cost-inventory-solutions') {
-      filePath = `${basePath}\\MD\\供应链管理：高成本、高库存、重资产的解决方案.md`;
-    } else if (pathId === 'three-lines-of-defense') {
-      filePath = `${basePath}\\MD\\供应链的三道防线：需求预测、库存计划、供应链执行.md`;
-    } else if (pathId === 'practitioner-expert-path') {
-      filePath = `${basePath}\\MD\\供应链管理：实践者的专家之路 (刘宝红).md`;
-    } else if (pathId === 'heavy-to-light-assets') {
-      filePath = `${basePath}\\MD\\供应链管理：重资产到轻资产的解决方案 (刘宝红).md`;
-    } else if (pathId === 'demand-forecasting-inventory-planning') {
-      filePath = `${basePath}\\MD\\需求预测和库存计划：一个实践者的角度.md`;
-    } else if (pathId === 'supply-chain-knowledge-base') {
-      filePath = `${basePath}\\行业供应链领域知识库.md`;
-    } else if (pathId === 'cvte-supply-chain-knowledge') {
-      filePath = `${basePath}\\CVTE供应链管理知识库.md`;
-    } else if (pathId === 'supply-chain-terminology') {
-      filePath = `${basePath}\\供应链域术语.md`;
-    }
-
-    if (filePath) {
-      return {
-        id: pathId,
-        title: mapping.title,
-        description: mapping.description,
-        filePath: filePath,
-        category: mapping.category,
-        tags: mapping.tags
-      };
-    }
-  }
-
-  return null;
+  return documentMap[pathId] ?? null;
 };
 
 const DocumentViewer: React.FC = () => {
