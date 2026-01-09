@@ -716,10 +716,10 @@ const handleClick = useCallback((id: string) => {
 
 #### 敏感信息管理
 ```bash
-# ✅ 使用环境变量
+// ✅ 使用环境变量
 VITE_API_KEY=your-api-key
 
-# ❌ 硬编码在代码中
+// ❌ 硬编码在代码中
 const API_KEY = 'sk-1234567890';
 ```
 
