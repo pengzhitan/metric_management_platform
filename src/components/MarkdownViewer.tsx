@@ -76,7 +76,8 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
         
         // 文件名映射：将DocumentViewer传递的路径映射到public/documents中的实际文件
         const getActualFileName = (inputPath: string): string => {
-          const fileName = inputPath.split('\\').pop() || inputPath.split('/').pop() || '';
+          // 同时支持 / 和 \ 分隔符
+          const fileName = inputPath.split(/[/\\]/).pop() || '';
           
           // 根据文件名模式匹配实际文件
           const fileNameMappings: Record<string, string> = {
@@ -88,7 +89,9 @@ const MarkdownViewer: React.FC<MarkdownViewerProps> = ({ filePath, title }) => {
             '需求预测和库存计划：一个实践者的角度.md': '需求预测和库存计划：一个实践者的角度.md',
             '行业供应链领域知识库.md': '行业供应链领域知识库.md',
             'CVTE供应链管理知识库.md': 'CVTE供应链管理知识库.md',
-            '供应链域术语.md': '供应链域术语.md'
+            '供应链域术语.md': '供应链域术语.md',
+            '华为数字化转型之道.md': '华为数字化转型之道.md',
+            '华为数字化转型之道-总结版.md': '华为数字化转型之道-总结版.md'
           };
           
           // 直接匹配文件名
