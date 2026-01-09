@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { useAppStore } from '@/store/useAppStore';
 import { useNavigate } from 'react-router-dom';
+import { message } from 'antd';
 import DomainCard from './DomainCard';
 import {
   Code,
@@ -54,19 +55,19 @@ const DomainsSection = () => {
         break;
       case 'rd':
         // 研发领域的跳转逻辑（暂时保留，未来可扩展）
-        console.log('研发领域页面开发中...');
+        message.info('功能开发中');
         break;
       case 'manufacturing':
         // 制造领域的跳转逻辑（暂时保留，未来可扩展）
-        console.log('制造领域页面开发中...');
+        message.info('功能开发中');
         break;
       case 'marketing':
         // 营销领域的跳转逻辑（暂时保留，未来可扩展）
-        console.log('营销领域页面开发中...');
+        message.info('功能开发中');
         break;
       case 'finance':
         // 财务领域的跳转逻辑（暂时保留，未来可扩展）
-        console.log('财务领域页面开发中...');
+        message.info('功能开发中');
         break;
       default:
         console.log(`未知领域: ${domainId}`);

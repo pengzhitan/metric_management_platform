@@ -5,6 +5,7 @@ import { traeBadgePlugin } from 'vite-plugin-trae-solo-badge';
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: "/metric_management_platform/",
   build: {
     sourcemap: 'hidden',
   },

@@ -1,9 +1,14 @@
 import { motion } from 'framer-motion';
+import { Link, useNavigate } from 'react-router-dom';
+import { message } from 'antd';
 import Navbar from '@/components/Navbar';
 import TechBackground from '@/components/TechBackground';
 import DomainsSection from '@/components/DomainsSection';
 
+const MotionLink = motion.create(Link);
+
 export default function Home() {
+  const navigate = useNavigate();
   return (
     <div className="min-h-screen relative overflow-hidden">
       {/* Tech Background */}
@@ -56,12 +61,14 @@ export default function Home() {
                   className="px-8 py-4 bg-gradient-to-r from-primary-500 to-primary-600 text-white font-semibold rounded-lg shadow-tech hover:shadow-tech-hover transition-all duration-300 hover:scale-105"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
+                  onClick={() => message.info('功能开发中')}
                 >开始学习</motion.button>
                 
                 <motion.button
                   className="px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg border border-white/20 hover:bg-white/20 transition-all duration-300 hover:scale-105"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
+                  onClick={() => navigate('/product')}
                 >
                   了解更多
                 </motion.button>
@@ -87,20 +94,20 @@ export default function Home() {
                 <p className="text-sm mb-2">© 2025 知识学习平台</p>
                 <p className="text-xs text-white/40 mb-4">专注于制造企业数字化转型知识分享</p>
                 <div className="space-y-2">
-                  <motion.a
-                    href="/supply-chain"
+                  <MotionLink
+                    to="/supply-chain"
                     className="block text-xs text-primary-400 hover:text-primary-300 transition-colors duration-200"
                     whileHover={{ x: 4 }}
                   >
                     → 供应链知识库
-                  </motion.a>
-                  <motion.a
-                    href="/knowledge"
+                  </MotionLink>
+                  <MotionLink
+                    to="/knowledge"
                     className="block text-xs text-primary-400 hover:text-primary-300 transition-colors duration-200"
                     whileHover={{ x: 4 }}
                   >
                     → 知识地图
-                  </motion.a>
+                  </MotionLink>
                 </div>
               </div>
 

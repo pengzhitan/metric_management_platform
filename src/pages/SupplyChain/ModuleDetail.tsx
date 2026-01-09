@@ -9,6 +9,7 @@ import { useSupplyChainStore } from '@/store/supplyChainStore';
 const ModuleDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const basename = import.meta.env.BASE_URL;
   const { modules, getModuleById, getRelatedModules, setSelectedModule } = useSupplyChainStore();
   const [isFullscreen, setIsFullscreen] = useState(false);
 
@@ -183,7 +184,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/04-主计划.svg" 
+                          src={`${basename}svgs/04-主计划.svg`} 
                           alt="主计划流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -329,7 +330,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/01-供应链战略规划.svg" 
+                          src={`${basename}svgs/01-供应链战略规划.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -375,7 +376,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/02-目标设定.svg" 
+                          src={`${basename}svgs/02-目标设定.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -422,7 +423,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/03-发展方向.svg" 
+                          src={`${basename}svgs/03-发展方向.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -469,7 +470,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/05-生产计划.svg" 
+                          src={`${basename}svgs/05-生产计划.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -559,7 +560,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/10-供应商分类.svg" 
+                          src={`${basename}svgs/10-供应商分类.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -684,7 +685,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/11-供应商评估.svg" 
+                          src={`${basename}svgs/11-供应商评估.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -810,7 +811,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/07-采购策略.svg" 
+                          src={`${basename}svgs/07-采购策略.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -1084,7 +1085,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/08-降本措施.svg" 
+                          src={`${basename}svgs/08-降本措施.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -1176,7 +1177,7 @@ const ModuleDetail: React.FC = () => {
                       <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/09-采购流程.svg" 
+                          src={`${basename}svgs/09-采购流程.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -1601,7 +1602,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/06-需求预测.svg" 
+                          src={`${basename}svgs/06-需求预测.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -2027,7 +2028,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/13-制造流程.svg" 
+                          src={`${basename}svgs/13-制造流程.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -2074,7 +2075,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/14-工艺管控.svg" 
+                          src={`${basename}svgs/14-工艺管控.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -2348,7 +2349,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/15-产能规划.svg" 
+                          src={`${basename}svgs/15-产能规划.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -2622,7 +2623,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/16-库存控制.svg" 
+                          src={`${basename}svgs/16-库存控制.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -2896,7 +2897,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/17-物料管理.svg" 
+                          src={`${basename}svgs/17-物料管理.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -3170,7 +3171,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/18-周转优化.svg" 
+                          src={`${basename}svgs/18-周转优化.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -3444,7 +3445,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/19-质量体系.svg" 
+                          src={`${basename}svgs/19-质量体系.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -3718,7 +3719,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/20-检验标准.svg" 
+                          src={`${basename}svgs/20-检验标准.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -3992,7 +3993,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/21-持续改进.svg" 
+                          src={`${basename}svgs/21-持续改进.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -4266,7 +4267,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/22-配送网络.svg" 
+                          src={`${basename}svgs/22-配送网络.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -4540,7 +4541,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/23-运输管理.svg" 
+                          src={`${basename}svgs/23-运输管理.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -4814,7 +4815,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/24-仓储优化.svg" 
+                          src={`${basename}svgs/24-仓储优化.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -5088,7 +5089,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/25-风险识别.svg" 
+                          src={`${basename}svgs/25-风险识别.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -5377,7 +5378,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/26-应急预案.svg" 
+                          src={`${basename}svgs/26-应急预案.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -5666,7 +5667,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/27-业务连续性.svg" 
+                          src={`${basename}svgs/27-业务连续性.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -5859,7 +5860,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/28-KPI设计.svg" 
+                          src={`${basename}svgs/28-KPI设计.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -6154,7 +6155,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/29-绩效评估.svg" 
+                          src={`${basename}svgs/29-绩效评估.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -6513,7 +6514,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/30-数据分析.svg" 
+                          src={`${basename}svgs/30-数据分析.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -6880,7 +6881,7 @@ const ModuleDetail: React.FC = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/12-合作伙伴关系.svg" 
+                          src={`${basename}svgs/12-合作伙伴关系.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -7411,7 +7412,7 @@ const ModuleDetail: React.FC = () => {
                       <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/31-组织设计.svg" 
+                          src={`${basename}svgs/31-组织设计.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -7690,7 +7691,7 @@ const ModuleDetail: React.FC = () => {
                       <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/32-流程优化.svg" 
+                          src={`${basename}svgs/32-流程优化.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -7969,7 +7970,7 @@ const ModuleDetail: React.FC = () => {
                       <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/33-职责分工.svg" 
+                          src={`${basename}svgs/33-职责分工.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -8248,7 +8249,7 @@ const ModuleDetail: React.FC = () => {
                       <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/34-系统集成.svg" 
+                          src={`${basename}svgs/34-系统集成.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -8527,7 +8528,7 @@ const ModuleDetail: React.FC = () => {
                       <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/35-数据治理.svg" 
+                          src={`${basename}svgs/35-数据治理.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />
@@ -8806,7 +8807,7 @@ const ModuleDetail: React.FC = () => {
                       <div className="grid grid-cols-1 lg:grid-cols-1 gap-4 sm:gap-6">
                       <div className="bg-white p-6 rounded-xl border border-blue-500/20 flex items-center justify-center min-h-[600px] relative group">
                         <img 
-                          src="/svgs/36-智能化应用.svg" 
+                          src={`${basename}svgs/36-智能化应用.svg`} 
                           alt="流程图" 
                           className="max-w-full max-h-full object-contain"
                         />

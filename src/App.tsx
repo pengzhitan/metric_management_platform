@@ -10,8 +10,11 @@ import DocumentViewer from "@/pages/DocumentViewer";
 
 
 export default function App() {
+  // Get the base URL from Vite environment variables
+  const basename = import.meta.env.BASE_URL;
+
   return (
-    <Router>
+    <Router basename={basename}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/product" element={<ProductIntroduction />} />

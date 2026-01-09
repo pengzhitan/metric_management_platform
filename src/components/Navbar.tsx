@@ -1,22 +1,35 @@
 import { motion } from 'framer-motion';
-import { Button } from 'antd';
+import { Button, message } from 'antd';
 import { User, Menu, X, Home, Package, GraduationCap, BookOpen, Database, Info } from 'lucide-react';
 import { useState } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, Link, useNavigate } from 'react-router-dom';
 import { useAppStore } from '@/store/useAppStore';
+
+const MotionLink = motion.create(Link);
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { user, setUser } = useAppStore();
   const location = useLocation();
+  const navigate = useNavigate();
+  // Get the base URL from Vite environment variables
+  const basename = import.meta.env.BASE_URL;
 
   const menuItems = [
     { label: '首页', href: '/', icon: Home, colorClass: 'text-blue-300' },
     { label: '产品介绍', href: '/product', icon: Package, colorClass: 'text-emerald-300' },
-    { label: '学习中心', href: '/learning', icon: GraduationCap, colorClass: 'text-orange-300' },
+    { label: '学习中心', href: '/learning', icon: GraduationCap, colorClass: 'text-orange-300', isComingSoon: true },
     { label: '知识库', href: '/knowledge', icon: Database, colorClass: 'text-purple-300' },
-    { label: '关于我们', href: '/about', icon: Info, colorClass: 'text-pink-300' },
+    { label: '关于我们', href: '/about', icon: Info, colorClass: 'text-pink-300', isComingSoon: true },
   ];
+
+  const handleNavClick = (e: React.MouseEvent, item: typeof menuItems[0]) => {
+    if (item.isComingSoon) {
+      e.preventDefault();
+      message.info('功能开发中');
+    }
+    setIsMobileMenuOpen(false);
+  };
 
   const isActive = (href: string) => {
     return location.pathname === href;
@@ -45,10 +58,10 @@ const Navbar = () => {
             className="flex items-center space-x-2 cursor-pointer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            onClick={() => window.location.href = '/'}
+            onClick={() => navigate('/')}
           >
             <img 
-              src="/cvte-logo.svg" 
+              src={`${basename}cvte-logo.svg`}
               alt="CVTE Logo" 
               className="h-8 sm:h-10 w-auto transition-all duration-300 hover:scale-110 hover:drop-shadow-lg"
             />
@@ -61,9 +74,10 @@ const Navbar = () => {
               const active = isActive(item.href);
               const IconComp = item.icon;
               return (
-                <motion.a
+                <MotionLink
                   key={item.label}
-                  href={item.href}
+                  to={item.href}
+                  onClick={(e) => handleNavClick(e, item)}
                   className={`text-white/90 hover:text-white transition-colors duration-200 relative ${
                     active ? 'text-white' : ''
                   }`}
@@ -85,7 +99,7 @@ const Navbar = () => {
                       layoutId="activeTab"
                     />
                   )}
-                </motion.a>
+                </MotionLink>
               );
             })}
           </div>
@@ -151,9 +165,9 @@ const Navbar = () => {
               const active = isActive(item.href);
               const IconComp = item.icon;
               return (
-                <motion.a
+                <MotionLink
                   key={item.label}
-                  href={item.href}
+                  to={item.href}
                   className={`block text-white/90 hover:text-white transition-colors duration-200 py-2 ${
                     active ? 'text-white font-medium' : ''
                   }`}
@@ -163,7 +177,7 @@ const Navbar = () => {
                     x: isMobileMenuOpen ? 0 : -20,
                   }}
                   transition={{ delay: index * 0.1 }}
-                  onClick={() => setIsMobileMenuOpen(false)}
+                  onClick={(e) => handleNavClick(e, item)}
                 >
                   <span className="inline-flex items-center gap-2">
                     {IconComp && (
@@ -171,7 +185,7 @@ const Navbar = () => {
                     )}
                     {item.label}
                   </span>
-                </motion.a>
+                </MotionLink>
               );
             })}
             
