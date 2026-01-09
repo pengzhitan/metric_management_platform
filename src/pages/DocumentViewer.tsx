@@ -85,6 +85,22 @@ const documentMap: Record<string, DocumentInfo> = {
     filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\供应链知识库\\03-文档资料\\AI知识库\\行业知识\\供应链域术语.md',
     category: '术语标准',
     tags: ['术语', '标准', '概念定义']
+  },
+  'huawei-digital-transformation': {
+    id: 'huawei-digital-transformation',
+    title: '华为数字化转型之道',
+    description: '华为公司数字化转型的方法论和实践经验，涵盖转型框架、实施路径和关键成功要素。',
+    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\public\\documents\\华为数字化转型之道.md',
+    category: '数字化转型',
+    tags: ['华为', '数字化转型', '方法论', '实践']
+  },
+  'huawei-digital-transformation-summary': {
+    id: 'huawei-digital-transformation-summary',
+    title: '华为数字化转型之道（总结版）',
+    description: '总结版文档，整合各章节核心要点，新增概述与使用指南以便快速阅览与检索。',
+    filePath: 'd:\\my-project\\CVTE\\metric_management_platform\\public\\documents\\华为数字化转型之道-总结版.md',
+    category: '数字化转型（摘要）',
+    tags: ['华为', '数字化转型', '摘要', '实践要点']
   }
 };
 

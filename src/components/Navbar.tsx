@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Button } from 'antd';
-import { User, Menu, X } from 'lucide-react';
+import { User, Menu, X, Home, Package, GraduationCap, BookOpen, Database, Info } from 'lucide-react';
 import { useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useAppStore } from '@/store/useAppStore';
@@ -11,11 +11,11 @@ const Navbar = () => {
   const location = useLocation();
 
   const menuItems = [
-    { label: '首页', href: '/' },
-    { label: '产品介绍', href: '/product' },
-    { label: '学习中心', href: '/learning' },
-    { label: '知识库', href: '/knowledge' },
-    { label: '关于我们', href: '/about' },
+    { label: '首页', href: '/', icon: Home, colorClass: 'text-blue-300' },
+    { label: '产品介绍', href: '/product', icon: Package, colorClass: 'text-emerald-300' },
+    { label: '学习中心', href: '/learning', icon: GraduationCap, colorClass: 'text-orange-300' },
+    { label: '知识库', href: '/knowledge', icon: Database, colorClass: 'text-purple-300' },
+    { label: '关于我们', href: '/about', icon: Info, colorClass: 'text-pink-300' },
   ];
 
   const isActive = (href: string) => {
@@ -59,6 +59,7 @@ const Navbar = () => {
           <div className="hidden md:flex items-center space-x-8">
             {menuItems.map((item, index) => {
               const active = isActive(item.href);
+              const IconComp = item.icon;
               return (
                 <motion.a
                   key={item.label}
@@ -71,7 +72,13 @@ const Navbar = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: index * 0.1 }}
                 >
-                  {item.label}
+                  <span className="inline-flex items-center gap-2">
+                    {/* 彩色图标装饰 */}
+                    {IconComp && (
+                      <IconComp className={`w-4 h-4 ${item.colorClass} drop-shadow`} />
+                    )}
+                    {item.label}
+                  </span>
                   {active && (
                     <motion.div
                       className="absolute -bottom-1 left-0 right-0 h-0.5 bg-primary-400"
@@ -142,6 +149,7 @@ const Navbar = () => {
           <div className="py-4 space-y-3 border-t border-white/20">
             {menuItems.map((item, index) => {
               const active = isActive(item.href);
+              const IconComp = item.icon;
               return (
                 <motion.a
                   key={item.label}
@@ -157,7 +165,12 @@ const Navbar = () => {
                   transition={{ delay: index * 0.1 }}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
-                  {item.label}
+                  <span className="inline-flex items-center gap-2">
+                    {IconComp && (
+                      <IconComp className={`w-4 h-4 ${item.colorClass} drop-shadow`} />
+                    )}
+                    {item.label}
+                  </span>
                 </motion.a>
               );
             })}

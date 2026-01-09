@@ -28,4 +28,8 @@ export default defineConfig({
     }), 
     tsconfigPaths()
   ],
+  server: {
+    port: 5177,
+    strictPort: true,
+  },
 })

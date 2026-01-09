@@ -22,8 +22,10 @@ import {
   PenTool,
   Code,
   BookOpen,
-  BarChart3
+  BarChart3,
+  Info
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const ProductIntroduction = () => {
   const fadeInUp = {
@@ -410,6 +412,50 @@ const ProductIntroduction = () => {
           </div>
         </section>
 
+        {/* 场景与角色适配（项目化） */}
+        <section className="py-20 px-4 sm:px-6 lg:px-8">
+          <div className="container mx-auto">
+            <motion.div className="text-center mb-16" {...fadeInUp}>
+              <div className="flex items-center justify-center mb-6">
+                <Users className="w-12 h-12 text-blue-400 mr-4" />
+                <h2 className="text-4xl md:text-5xl font-bold text-white">场景与角色适配</h2>
+              </div>
+              <p className="text-white/80 max-w-4xl mx-auto">结合CVTE制造供应链特点，围绕不同角色提供定制化学习与资料聚合入口</p>
+            </motion.div>
+
+            <motion.div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" variants={staggerContainer} initial="initial" animate="animate">
+              {[ 
+                { title: '供应计划员', desc: '需求预测、库存计划、供需平衡方法论与实操指引', doc: '/documents/three-lines-of-defense' },
+                { title: '采购经理', desc: '采购策略、供应商管理、成本优...' },
+                { title: '仓储与物流', desc: '入库出库、周转效率、库容优化与异常处理', doc: '/documents/high-cost-inventory-solutions' },
+                { title: '供应商开发', desc: '供应商评估、导入流程与协同改进机制', doc: '/documents/heavy-to-light-assets' },
+                { title: '数据分析师', desc: '指标口径、数据质量校验与可视化呈现最佳实践', doc: '/documents/demand-forecasting-inventory-planning' },
+                { title: '业务负责人', desc: '目标拆解、经营看板、滚动评审与例会机制', doc: '/knowledge' }
+              ].map((item, idx) => (
+                <motion.div key={idx} className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-all duration-300" variants={fadeInUp} whileHover={{ y: -6 }}>
+                  <div className="flex items-center mb-4">
+                    <div className="w-10 h-10 rounded-lg bg-gradient-to-r from-primary-400 to-primary-600 flex items-center justify-center text-white mr-3">
+                      <Users className="w-5 h-5" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-white">{item.title}</h3>
+                  </div>
+                  <p className="text-white/70 mb-4">{item.desc}</p>
+                  <div className="flex gap-3">
+                    <Link to={item.doc} className="inline-flex items-center px-4 py-2 rounded-lg bg-gradient-to-r from-blue-600 to-purple-600 text-white hover:from-blue-700 hover:to-purple-700 transition-all">
+                      <FileText className="w-4 h-4 mr-2" />
+                      查看示例
+                    </Link>
+                    <Link to="/knowledge" className="inline-flex items-center px-4 py-2 rounded-lg bg-white/10 text-white hover:bg-white/20 transition-all">
+                      <Search className="w-4 h-4 mr-2" />
+                      去知识库
+                    </Link>
+                  </div>
+                </motion.div>
+              ))}
+            </motion.div>
+          </div>
+        </section>
+
         {/* 技术亮点 */}
         <section className="py-20 px-4 sm:px-6 lg:px-8">
           <div className="container mx-auto">
@@ -451,61 +497,160 @@ const ProductIntroduction = () => {
           </div>
         </section>
 
-        {/* 后续发展规划 */}
+        {/* 实现过程 */}
         <section className="py-20 px-4 sm:px-6 lg:px-8">
           <div className="container mx-auto">
-            <motion.div
-              className="text-center mb-16"
-              {...fadeInUp}
-            >
+            <motion.div className="text-center mb-16" {...fadeInUp}>
               <div className="flex items-center justify-center mb-6">
-                <Rocket className="w-12 h-12 text-blue-400 mr-4" />
-                <h2 className="text-4xl md:text-5xl font-bold text-white">后续发展规划</h2>
+                <Zap className="w-12 h-12 text-blue-400 mr-4" />
+                <h2 className="text-4xl md:text-5xl font-bold text-white">实现过程</h2>
               </div>
+              <p className="text-white/80 max-w-4xl mx-auto">从需求分析到技术实现，完整的项目开发流程</p>
             </motion.div>
-            
-            <motion.div
-              className="space-y-8"
-              variants={staggerContainer}
-              initial="initial"
-              animate="animate"
-            >
-              {roadmapItems.map((item, index) => (
-                <motion.div
-                  key={index}
-                  className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 hover:border-white/20 transition-all duration-300 group"
-                  variants={fadeInUp}
-                  whileHover={{ x: 10 }}
-                >
-                  <div className="flex flex-col md:flex-row items-start md:items-center justify-between">
-                    <div className="flex-1">
-                      <div className="flex items-center mb-4">
-                        <motion.div 
-                          className={`bg-gradient-to-r ${item.color} p-2 rounded-lg mr-4 group-hover:scale-110 transition-transform duration-300`}
-                          whileHover={{ rotate: 360 }}
-                          transition={{ duration: 0.6 }}
-                        >
-                          <div className="text-white">
-                            {item.icon}
-                          </div>
-                        </motion.div>
-                        <span className="bg-gradient-to-r from-primary-400 to-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium mr-4">
-                          {item.phase}
-                        </span>
-                        <span className="text-white/60 text-sm">{item.timeline}</span>
-                      </div>
-                      <h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3>
-                      <p className="text-white/70">{item.description}</p>
-                    </div>
-                    <ArrowRight className="w-6 h-6 text-blue-400 mt-4 md:mt-0 md:ml-4" />
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {/* 需求分析与规划 */}
+              <motion.div className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10" variants={fadeInUp}>
+                <div className="flex items-center mb-6">
+                  <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-blue-500 to-blue-600 flex items-center justify-center text-white mr-4">
+                    <FileText className="w-6 h-6" />
                   </div>
-                </motion.div>
-              ))}
-            </motion.div>
+                  <h3 className="text-2xl font-semibold text-white">需求分析与规划</h3>
+                </div>
+                <div className="space-y-4">
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-blue-400 text-xs font-bold">1</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">需求文档编写</h4>
+                      <p className="text-white/70">详细记录功能需求、非功能需求和约束条件</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-blue-400 text-xs font-bold">2</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">功能清单梳理</h4>
+                      <p className="text-white/70">系统化整理功能点，明确优先级和依赖关系</p>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* 系统架构设计 */}
+              <motion.div className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10" variants={fadeInUp}>
+                <div className="flex items-center mb-6">
+                  <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-purple-500 to-purple-600 flex items-center justify-center text-white mr-4">
+                    <Layers className="w-6 h-6" />
+                  </div>
+                  <h3 className="text-2xl font-semibold text-white">系统架构设计</h3>
+                </div>
+                <div className="space-y-4">
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-purple-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-purple-400 text-xs font-bold">1</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">架构设计文档编制</h4>
+                      <p className="text-white/70">绘制系统架构图，定义模块和接口</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-purple-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-purple-400 text-xs font-bold">2</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">技术方案评审</h4>
+                      <p className="text-white/70">多角度评估技术选型，确保方案可行性</p>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* 知识库构建 */}
+              <motion.div className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10" variants={fadeInUp}>
+                <div className="flex items-center mb-6">
+                  <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-green-500 to-green-600 flex items-center justify-center text-white mr-4">
+                    <BookOpen className="w-6 h-6" />
+                  </div>
+                  <h3 className="text-2xl font-semibold text-white">知识库构建</h3>
+                </div>
+                <div className="space-y-4">
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-green-400 text-xs font-bold">1</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">内部知识汇总</h4>
+                      <p className="text-white/70">使用KB爬取MCP工具收集内部知识</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-green-400 text-xs font-bold">2</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">外部知识处理</h4>
+                      <p className="text-white/70">通过PDF转MD程序处理外部文档</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-green-400 text-xs font-bold">3</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">知识沉淀</h4>
+                      <p className="text-white/70">使用知识归纳总结Python程序处理知识</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-green-400 text-xs font-bold">4</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">可视化呈现</h4>
+                      <p className="text-white/70">利用drawio流程图绘制MCP工具创建图表</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-green-400 text-xs font-bold">5</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">智能问答系统</h4>
+                      <p className="text-white/70">集成dify问答机器人实现智能交互</p>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* 核心技术实现 */}
+              <motion.div className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10" variants={fadeInUp}>
+                <div className="flex items-center mb-6">
+                  <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-orange-500 to-orange-600 flex items-center justify-center text-white mr-4">
+                    <Code className="w-6 h-6" />
+                  </div>
+                  <h3 className="text-2xl font-semibold text-white">核心技术实现</h3>
+                </div>
+                <div className="space-y-4">
+                  <div className="flex items-start space-x-3">
+                    <div className="w-6 h-6 rounded-full bg-orange-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-orange-400 text-xs font-bold">1</span>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-medium text-white mb-1">Trae AI IDE开发</h4>
+                      <p className="text-white/70">集成智能代码生成功能，提升开发效率</p>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            </div>
           </div>
         </section>
 
-        {/* 作者团队 */}
+        {/* 开发团队 */}
         <section className="py-20 px-4 sm:px-6 lg:px-8">
           <div className="container mx-auto">
             <motion.div
@@ -514,11 +659,9 @@ const ProductIntroduction = () => {
             >
               <div className="flex items-center justify-center mb-6">
                 <Users className="w-12 h-12 text-blue-400 mr-4" />
-                <h2 className="text-4xl md:text-5xl font-bold text-white">作者团队</h2>
+                <h2 className="text-4xl md:text-5xl font-bold text-white">开发团队</h2>
               </div>
-              <p className="text-xl text-white/80 max-w-2xl mx-auto">
-                专业的团队，专注的态度，为您提供优质的学习体验
-              </p>
+              <p className="text-white/80 max-w-4xl mx-auto">专业的技术团队，为您提供优质的服务</p>
             </motion.div>
             
             <motion.div
@@ -530,16 +673,20 @@ const ProductIntroduction = () => {
               {teamMembers.map((member, index) => (
                 <motion.div
                   key={index}
-                  className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-all duration-300 text-center"
+                  className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-all duration-300 group"
                   variants={fadeInUp}
                   whileHover={{ y: -10, scale: 1.05 }}
                 >
-                  <div className={`w-20 h-20 rounded-full bg-gradient-to-r ${member.color} flex items-center justify-center mx-auto mb-4`}>
-                    <span className="text-white font-bold text-2xl">{member.name.charAt(0)}</span>
-                  </div>
+                  <motion.div 
+                    className={`w-16 h-16 rounded-xl bg-gradient-to-r ${member.color} flex items-center justify-center mb-4 text-white group-hover:scale-110 transition-transform duration-300`}
+                    whileHover={{ rotate: 360 }}
+                    transition={{ duration: 0.6 }}
+                  >
+                    <Users className="w-8 h-8" />
+                  </motion.div>
                   <h3 className="text-xl font-semibold text-white mb-2">{member.name}</h3>
-                  <p className="text-primary-400 font-medium mb-3">{member.role}</p>
-                  <p className="text-white/70 text-sm">{member.description}</p>
+                  <p className="text-white/70 text-sm mb-3">{member.role}</p>
+                  <p className="text-white/60 text-xs">{member.description}</p>
                 </motion.div>
               ))}
             </motion.div>
@@ -547,17 +694,24 @@ const ProductIntroduction = () => {
         </section>
 
         {/* Footer */}
-        <footer className="relative z-10 py-12 px-4 sm:px-6 lg:px-8 border-t border-white/10">
-          <div className="container mx-auto text-center">
-            <motion.div
-              className="text-white/60"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.8 }}
-            >
-              <p className="text-sm mb-2">© 2025 知识学习平台</p>
-              <p className="text-xs text-white/40">专注于制造企业数字化转型知识分享</p>
-            </motion.div>
+        <footer className="py-12 px-4 sm:px-6 lg:px-8">
+          <div className="container mx-auto">
+            <div className="text-center">
+              <h3 className="text-2xl font-bold text-white mb-4">知识学习平台</h3>
+              <p className="text-white/70 mb-6">专注于制造企业数字化转型知识分享</p>
+              <div className="flex justify-center space-x-6">
+                <Link to="/knowledge" className="text-white/60 hover:text-white transition-colors">
+                  知识库
+                </Link>
+                <Link to="/documents" className="text-white/60 hover:text-white transition-colors">
+                  文档
+                </Link>
+                <Link to="/" className="text-white/60 hover:text-white transition-colors">
+                  首页
+                </Link>
+              </div>
+              <p className="text-xs text-white/40 mt-8">专注于制造企业数字化转型知识分享</p>
+            </div>
           </div>
         </footer>
       </main>

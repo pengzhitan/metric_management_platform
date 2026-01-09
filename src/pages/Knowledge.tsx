@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Search, Book, FileText, Target, TrendingUp, BarChart3, Users, Database, ArrowLeft, Home } from 'lucide-react';
+import { Search, Book, FileText, Target, TrendingUp, BarChart3, Users, Database, ArrowLeft, Home, Share2, X } from 'lucide-react';
 
 interface Document {
   id: string;
@@ -11,9 +11,20 @@ interface Document {
   icon: React.ReactNode;
   path: string;
   tags: string[];
+  svgPath?: string;
 }
 
 const documents: Document[] = [
+  {
+    id: '10',
+    title: '华为数字化转型之道',
+    description: '华为企业架构与变革管理部著作，系统阐述华为数字化转型的战略选择、框架方法、实践经验和平台能力建设。',
+    category: '数字化转型',
+    icon: <Database className="w-6 h-6" />,
+    path: 'huawei-digital-transformation',
+    tags: ['数字化转型', '企业架构', '变革管理', '华为实践'],
+    svgPath: '/svgs/华为数字化转型之道-思维导图.svg'
+  },
   {
     id: '7',
     title: '供应链领域知识库',
@@ -97,11 +108,12 @@ const documents: Document[] = [
   }
 ];
 
-const categories = ['全部', '核心理论', '解决方案', '职业发展', '技术方法', '知识库', 'CVTE实践', '术语标准'];
+const categories = ['全部', '数字化转型', '核心理论', '解决方案', '职业发展', '技术方法', '知识库', 'CVTE实践', '术语标准'];
 
 const Knowledge: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('全部');
+  const [previewSvg, setPreviewSvg] = useState<string | null>(null);
 
 
   const filteredDocuments = documents.filter(doc => {
@@ -242,14 +254,25 @@ const Knowledge: React.FC = () => {
                   ))}
                 </div>
 
-                {/* Action Button */}
-                <Link
-                  to={`/documents/${doc.path}`}
-                  className="inline-flex items-center space-x-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 font-medium"
-                >
-                  <FileText className="w-4 h-4" />
-                  <span>查看文档</span>
-                </Link>
+                {/* Action Buttons */}
+                <div className="flex items-center space-x-4">
+                  <Link
+                    to={`/documents/${doc.path}`}
+                    className="inline-flex items-center space-x-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-4 py-2 rounded-lg hover:from-blue-700 hover:to-purple-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 font-medium"
+                  >
+                    <FileText className="w-4 h-4" />
+                    <span>查看文档</span>
+                  </Link>
+                  {doc.svgPath && (
+                    <button
+                      onClick={() => setPreviewSvg(doc.svgPath!)}
+                      className="inline-flex items-center space-x-2 bg-gradient-to-r from-gray-600 to-gray-700 text-white px-4 py-2 rounded-lg hover:from-gray-700 hover:to-gray-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 font-medium"
+                    >
+                      <Share2 className="w-4 h-4" />
+                      <span>思维导图</span>
+                    </button>
+                  )}
+                </div>
               </div>
             </motion.div>
           ))}
@@ -300,6 +323,42 @@ const Knowledge: React.FC = () => {
 
 
       </div>
+
+      {/* SVG Preview Modal */}
+      {previewSvg && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          className="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center z-50"
+          onClick={() => setPreviewSvg(null)}
+        >
+          <motion.div
+            initial={{ scale: 0.8, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            exit={{ scale: 0.8, opacity: 0 }}
+            className="relative w-full h-full p-4 md:p-8 lg:p-12"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setPreviewSvg(null)}
+              className="absolute top-4 right-4 text-white bg-gray-800/50 rounded-full p-2 hover:bg-gray-700/70 transition-colors z-10"
+            >
+              <X className="w-6 h-6" />
+            </button>
+            <div className="w-full h-full flex items-center justify-center">
+              <motion.img
+                src={previewSvg}
+                alt="Mind Map Preview"
+                className="max-w-full max-h-full object-contain bg-white"
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.3 }}
+              />
+            </div>
+          </motion.div>
+        </motion.div>
+      )}
     </div>
   );
 };

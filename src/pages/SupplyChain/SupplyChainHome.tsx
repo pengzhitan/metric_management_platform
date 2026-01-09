@@ -170,8 +170,8 @@ const SupplyChainHome: React.FC = () => {
               {/* 页签导航 */}
               <div className="flex flex-wrap border-b border-gray-200 mb-6">
                 {[
-                  { name: '系统架构图', image: '/svgs/00-供应链系统架构图.svg' },
-                  { name: '应用架构图', image: '/svgs/00-LTC 供应链应用架构图.svg' },
+                  { name: '系统集成图', image: '/svgs/00-供应链系统集成图.svg' },
+                  { name: '应用架构图', image: '/svgs/00-供应链应用架构图.svg' },
                   { name: '执行流程图', image: '/svgs/00-供应链执行流程图.svg' }
                 ].map((tab, index) => (
                   <button
@@ -192,13 +192,13 @@ const SupplyChainHome: React.FC = () => {
               <div className="flex items-center justify-center relative">
                 <img
                   src={[
-                    '/svgs/00-供应链系统架构图.svg',
-                    '/svgs/00-LTC 供应链应用架构图.svg',
+                    '/svgs/00-供应链系统集成图.svg',
+                    '/svgs/00-供应链应用架构.svg',
                     '/svgs/00-供应链执行流程图.svg'
                   ][activeTab]}
                   alt={[
-                    '供应链系统架构图',
-                    'LTC 供应链应用架构图',
+                    '供应链系统集成图',
+                    '供应链应用架构图',
                     '供应链执行流程图'
                   ][activeTab]}
                   className="max-w-full max-h-[500px] object-contain rounded-lg shadow-lg"
@@ -227,13 +227,13 @@ const SupplyChainHome: React.FC = () => {
                 </button>
                 <img
                   src={[
-                    '/svgs/00-供应链系统架构图.svg',
-                    '/svgs/00-LTC 供应链应用架构图.svg',
+                    '/svgs/00-供应链系统集成图.svg',
+                    '/svgs/00-供应链应用架构.svg',
                     '/svgs/00-供应链执行流程图.svg'
                   ][activeTab]}
                   alt={[
-                    '供应链系统架构图',
-                    'LTC 供应链应用架构图',
+                    '供应链系统集成图',
+                    '供应链应用架构图',
                     '供应链执行流程图'
                   ][activeTab]}
                   className="max-w-full max-h-full object-contain"

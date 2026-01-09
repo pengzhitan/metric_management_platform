@@ -34,10 +34,17 @@
     <style>
       #dify-chatbot-bubble-button {
         background-color: #1C64F2 !important;
+        /* Move bubble above the page's scroll-to-top button (which sits at bottom-8 ~ 2rem) */
+        bottom: 6.5rem !important; /* ~104px */
+        right: 2rem !important;    /* align with page padding */
+        z-index: 60 !important;    /* ensure above surrounding UI */
       }
       #dify-chatbot-bubble-window {
         width: 36rem !important;
         height: 40rem !important;
+        /* Keep window comfortably above the bubble and page edge */
+        bottom: 10rem !important;
+        right: 2rem !important;
       }
     </style>
   </body>
